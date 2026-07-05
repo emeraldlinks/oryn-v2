@@ -1,0 +1,18 @@
+{
+  "name": "Attendance__ae31a4ee62bd",
+  "modelName": "Attendance",
+  "tableName": "attendance",
+  "schemaHash": "ae31a4ee62bde28c4f689414dd5a0bc7f54a5ef2a8a7e7508aa743ac7ab41932",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.893Z",
+  "fields": [
+    "id",
+    "employeeId",
+    "clockedInAt",
+    "clockedOutAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "employee"
+  ]
+}

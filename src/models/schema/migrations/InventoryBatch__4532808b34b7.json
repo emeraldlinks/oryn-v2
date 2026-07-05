@@ -1,0 +1,26 @@
+{
+  "name": "InventoryBatch__4532808b34b7",
+  "modelName": "InventoryBatch",
+  "tableName": "inventory_batches",
+  "schemaHash": "4532808b34b7bdb458b0fdb4c428a1da8ff956ef963b3453b9040b6508e7d750",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.081Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "batchNumber",
+    "manufacturerDate",
+    "expiryDate",
+    "quantity",
+    "warehouseId",
+    "cost",
+    "status",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item",
+    "warehouse"
+  ]
+}

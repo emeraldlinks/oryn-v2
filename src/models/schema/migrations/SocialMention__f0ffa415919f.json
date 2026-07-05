@@ -1,0 +1,23 @@
+{
+  "name": "SocialMention__f0ffa415919f",
+  "modelName": "SocialMention",
+  "tableName": "social_mentions",
+  "schemaHash": "f0ffa415919f0e46a0d13b05f08e4e82c8810ec08aca1e8df39847c7d9d607a1",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.468Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "platform",
+    "authorName",
+    "authorAvatar",
+    "content",
+    "postedAt",
+    "sentiment",
+    "postUrl",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "ForumTopic__380b4a0b87c4",
+  "modelName": "ForumTopic",
+  "tableName": "forum_topics",
+  "schemaHash": "380b4a0b87c441cb6a38ef57f11acfb8e32930d5e948cb8e52867391d13aed4d",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.055Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "authorId",
+    "lastActivityAt",
+    "views",
+    "status",
+    "pinned",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "author"
+  ]
+}

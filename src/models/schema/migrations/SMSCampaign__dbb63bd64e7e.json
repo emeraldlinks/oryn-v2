@@ -1,0 +1,23 @@
+{
+  "name": "SMSCampaign__dbb63bd64e7e",
+  "modelName": "SMSCampaign",
+  "tableName": "sms_campaigns",
+  "schemaHash": "dbb63bd64e7efa61d610d0ff077e1c2537060108e00108b81e3d6e93fdd9a961",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.463Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "body",
+    "status",
+    "scheduledAt",
+    "sentAt",
+    "recipientCount",
+    "deliveredCount",
+    "targetFilters",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "WordpressSite__d601255b5984",
+  "modelName": "WordpressSite",
+  "tableName": "wordpress_sites",
+  "schemaHash": "d601255b59845784f0bb98311c5dfc9f267338301cde89d7945ff5c1eef12445",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.698Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "siteUrl",
+    "appUsername",
+    "appPassword",
+    "siteName",
+    "connectedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "posts"
+  ]
+}

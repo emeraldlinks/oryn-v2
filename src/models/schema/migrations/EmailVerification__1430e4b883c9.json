@@ -1,0 +1,18 @@
+{
+  "name": "EmailVerification__1430e4b883c9",
+  "modelName": "EmailVerification",
+  "tableName": "email_verifications",
+  "schemaHash": "1430e4b883c97214efd68f7cb3adccfbc215b17a45cb011e7b15e332b6464607",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.031Z",
+  "fields": [
+    "id",
+    "userId",
+    "email",
+    "token",
+    "expiresAt",
+    "used",
+    "createdAt",
+    "updatedAt"
+  ]
+}

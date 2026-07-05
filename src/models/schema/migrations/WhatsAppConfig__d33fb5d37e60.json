@@ -1,0 +1,22 @@
+{
+  "name": "WhatsAppConfig__d33fb5d37e60",
+  "modelName": "WhatsAppConfig",
+  "tableName": "whatsapp_configs",
+  "schemaHash": "d33fb5d37e60e176e5e3c1d97cb06f9cb7a030a5251a4f466047c5d3e8ac20fc",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.678Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "phoneNumberId",
+    "accessToken",
+    "businessPhoneNumber",
+    "verifyToken",
+    "webhookSecret",
+    "active",
+    "webhookVerifiedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

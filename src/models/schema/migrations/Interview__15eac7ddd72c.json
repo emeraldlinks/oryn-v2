@@ -1,0 +1,33 @@
+{
+  "name": "Interview__15eac7ddd72c",
+  "modelName": "Interview",
+  "tableName": "interviews",
+  "schemaHash": "15eac7ddd72c8f005c6c990f293633f5893c6eea56ae72b260ea772bdad370e5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.075Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "applicationId",
+    "candidateId",
+    "interviewerId",
+    "type",
+    "scheduledAt",
+    "durationMinutes",
+    "location",
+    "meetingLink",
+    "status",
+    "feedback",
+    "rating",
+    "questions",
+    "reviewerNotes",
+    "completedById",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "application",
+    "candidate",
+    "interviewer"
+  ]
+}

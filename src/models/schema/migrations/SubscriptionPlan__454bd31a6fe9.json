@@ -1,0 +1,27 @@
+{
+  "name": "SubscriptionPlan__454bd31a6fe9",
+  "modelName": "SubscriptionPlan",
+  "tableName": "subscription_plans",
+  "schemaHash": "454bd31a6fe9da5028dba7bb7cfaf4cf892632d4c1eacfad10b93d53a2866933",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.616Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "price",
+    "currency",
+    "billingCycle",
+    "features",
+    "active",
+    "sortOrder",
+    "isPopular",
+    "trialDays",
+    "isGlobal",
+    "createdAt",
+    "updatedAt",
+    "subscriptions",
+    "planFeatures"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "SubscriptionInvoice__40ef13b2dbe9",
+  "modelName": "SubscriptionInvoice",
+  "tableName": "subscription_invoices",
+  "schemaHash": "40ef13b2dbe9f3f28cd4e84e066ff043e727a1abb3af81fc8fc582dd09a46781",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.609Z",
+  "fields": [
+    "id",
+    "subscriptionId",
+    "invoiceId",
+    "periodStart",
+    "periodEnd",
+    "createdAt",
+    "updatedAt",
+    "subscription",
+    "invoice"
+  ]
+}

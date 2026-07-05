@@ -1,0 +1,19 @@
+{
+  "name": "OrderItem__2f0beef0ea6e",
+  "modelName": "OrderItem",
+  "tableName": "order_items",
+  "schemaHash": "2f0beef0ea6e40081193ac6b13f7e66b996858846c5d4e93ab6dc537dcddbe85",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.350Z",
+  "fields": [
+    "id",
+    "orderId",
+    "productId",
+    "quantity",
+    "unitPrice",
+    "createdAt",
+    "updatedAt",
+    "order",
+    "product"
+  ]
+}

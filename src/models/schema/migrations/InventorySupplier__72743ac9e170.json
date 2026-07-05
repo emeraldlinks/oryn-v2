@@ -1,0 +1,29 @@
+{
+  "name": "InventorySupplier__72743ac9e170",
+  "modelName": "InventorySupplier",
+  "tableName": "inventory_suppliers",
+  "schemaHash": "72743ac9e1706d14069ad1f654f131b516becb8afc5710e10a11241d23f6bc35",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.226Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "code",
+    "contactPerson",
+    "email",
+    "phone",
+    "address",
+    "city",
+    "state",
+    "country",
+    "paymentTerms",
+    "taxId",
+    "isActive",
+    "rating",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

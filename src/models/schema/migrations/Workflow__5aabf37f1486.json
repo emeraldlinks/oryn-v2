@@ -1,0 +1,29 @@
+{
+  "name": "Workflow__5aabf37f1486",
+  "modelName": "Workflow",
+  "tableName": "workflows",
+  "schemaHash": "5aabf37f14865afe90ded4c85d186e2d9b406d3789c892709344a6a30f68dd53",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.707Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "pluginId",
+    "triggerType",
+    "triggerConfig",
+    "steps",
+    "errorConfig",
+    "active",
+    "runCount",
+    "failureCount",
+    "lastRunAt",
+    "lastError",
+    "isTemplate",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

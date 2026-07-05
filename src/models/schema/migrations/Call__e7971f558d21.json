@@ -1,0 +1,27 @@
+{
+  "name": "Call__e7971f558d21",
+  "modelName": "Call",
+  "tableName": "calls",
+  "schemaHash": "e7971f558d21cef56eba03d3a6a921c72c8d6e21cbfdee689bb65cca1ae9471d",
+  "batch": 2,
+  "appliedAt": "2026-07-04T02:06:57.517Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "userId",
+    "direction",
+    "phoneNumber",
+    "duration",
+    "recordingUrl",
+    "transcript",
+    "sentiment",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "dealId",
+    "workspace",
+    "contact",
+    "user"
+  ]
+}

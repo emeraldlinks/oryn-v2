@@ -1,0 +1,31 @@
+{
+  "name": "InventoryMovement__ef921d550985",
+  "modelName": "InventoryMovement",
+  "tableName": "inventory_movements",
+  "schemaHash": "ef921d5509852406bf2f9e675e1327f9a1aec7c4f44a8d7db1c9fcf96d3e94d2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.104Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "variantId",
+    "warehouseId",
+    "type",
+    "quantity",
+    "reference",
+    "referenceId",
+    "unitCost",
+    "totalCost",
+    "notes",
+    "performedById",
+    "performedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item",
+    "variant",
+    "warehouse",
+    "performedBy"
+  ]
+}

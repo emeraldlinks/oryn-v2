@@ -1,0 +1,21 @@
+{
+  "name": "InventoryBrand__1757c1c729d7",
+  "modelName": "InventoryBrand",
+  "tableName": "inventory_brands",
+  "schemaHash": "1757c1c729d7a452d0c817ff779a44954800507d0af859045004e4abb392b285",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.083Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "slug",
+    "description",
+    "logoUrl",
+    "website",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

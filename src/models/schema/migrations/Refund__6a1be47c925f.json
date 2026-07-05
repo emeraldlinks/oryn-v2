@@ -1,0 +1,22 @@
+{
+  "name": "Refund__6a1be47c925f",
+  "modelName": "Refund",
+  "tableName": "refunds",
+  "schemaHash": "6a1be47c925f1520ee02aaba25fba438ca0aa2812c8fe4dc2b46378b8758682f",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.421Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "invoiceId",
+    "amount",
+    "currency",
+    "reason",
+    "status",
+    "processedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "invoice"
+  ]
+}

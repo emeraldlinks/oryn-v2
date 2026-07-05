@@ -1,0 +1,32 @@
+{
+  "name": "InventoryStockTransfer__9034afd33b32",
+  "modelName": "InventoryStockTransfer",
+  "tableName": "inventory_stock_transfers",
+  "schemaHash": "9034afd33b32745740e5eca283614310e69ec2cb2a44d82aab9e6de6bf4a4b20",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.223Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "variantId",
+    "fromWarehouseId",
+    "toWarehouseId",
+    "quantity",
+    "status",
+    "transferredById",
+    "receivedById",
+    "transferredAt",
+    "receivedAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item",
+    "variant",
+    "fromWarehouse",
+    "toWarehouse",
+    "transferredBy",
+    "receivedBy"
+  ]
+}

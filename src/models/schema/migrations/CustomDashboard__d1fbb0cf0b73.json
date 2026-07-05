@@ -1,0 +1,20 @@
+{
+  "name": "CustomDashboard__d1fbb0cf0b73",
+  "modelName": "CustomDashboard",
+  "tableName": "custom_dashboards",
+  "schemaHash": "d1fbb0cf0b73e45dfa50e5359b49016cd376f87ddd6345aa5778800dc0fdd0da",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.993Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "widgets",
+    "sortOrder",
+    "shared",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "WorkspaceQuota__38a46ae9ca98",
+  "modelName": "WorkspaceQuota",
+  "tableName": "workspace_quotas",
+  "schemaHash": "38a46ae9ca98a4ec2b6f368911efb0ccf82a089750a966305e3e40bf50457a77",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.736Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "maxUsers",
+    "maxStorageGb",
+    "maxContacts",
+    "maxDeals",
+    "maxProjects",
+    "canUseAI",
+    "canUseAPI",
+    "canUseAutomation",
+    "canUseStaffManagement",
+    "canUseInventory",
+    "limits",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

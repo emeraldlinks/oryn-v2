@@ -1,0 +1,26 @@
+{
+  "name": "InventoryVariant__c56f229d9f14",
+  "modelName": "InventoryVariant",
+  "tableName": "inventory_variants",
+  "schemaHash": "c56f229d9f147a562951eb3ce79010f1750d8826d33d19d7734ecb70cdabf298",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.233Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "name",
+    "sku",
+    "barcode",
+    "price",
+    "cost",
+    "imageUrl",
+    "attributes",
+    "stock",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item"
+  ]
+}

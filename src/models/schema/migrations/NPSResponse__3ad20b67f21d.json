@@ -1,0 +1,20 @@
+{
+  "name": "NPSResponse__3ad20b67f21d",
+  "modelName": "NPSResponse",
+  "tableName": "nps_responses",
+  "schemaHash": "3ad20b67f21d4d9ed66c01e6b18f00134ada2e0da3d0a2abd6649acf47b390ef",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.326Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "score",
+    "comment",
+    "surveyId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact"
+  ]
+}

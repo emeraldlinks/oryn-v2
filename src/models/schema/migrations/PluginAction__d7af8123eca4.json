@@ -1,0 +1,22 @@
+{
+  "name": "PluginAction__d7af8123eca4",
+  "modelName": "PluginAction",
+  "tableName": "plugin_actions",
+  "schemaHash": "d7af8123eca4316ee6705a8dba6f067e26915605fcd5201ec91885de47f0ba9c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.371Z",
+  "fields": [
+    "id",
+    "pluginId",
+    "workspaceId",
+    "actionType",
+    "displayName",
+    "description",
+    "paramSchema",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "plugin",
+    "workspace"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "LeaveRequest__34fbfa0eb773",
+  "modelName": "LeaveRequest",
+  "tableName": "leave_requests",
+  "schemaHash": "34fbfa0eb773fdb95128015b30070a4078acaa2fed3958862a4fb9608701afe4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.281Z",
+  "fields": [
+    "id",
+    "employeeId",
+    "type",
+    "startDate",
+    "endDate",
+    "status",
+    "reason",
+    "approvedBy",
+    "createdAt",
+    "updatedAt",
+    "employee",
+    "approver"
+  ]
+}

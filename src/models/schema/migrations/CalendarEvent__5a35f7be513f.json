@@ -1,0 +1,28 @@
+{
+  "name": "CalendarEvent__5a35f7be513f",
+  "modelName": "CalendarEvent",
+  "tableName": "calendar_events",
+  "schemaHash": "5a35f7be513f1d8697f38c32e1780bb62fbf1ffe25e6086346376453e6663fd2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.939Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "description",
+    "startTime",
+    "endTime",
+    "allDay",
+    "color",
+    "attendees",
+    "userId",
+    "contactId",
+    "location",
+    "externalEventId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user",
+    "contact"
+  ]
+}

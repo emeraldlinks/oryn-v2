@@ -1,0 +1,22 @@
+{
+  "name": "BackupRecord__cb0d23f6e18e",
+  "modelName": "BackupRecord",
+  "tableName": "backup_records",
+  "schemaHash": "cb0d23f6e18e278c31ebb69c6a05669d1451eac1629563a443f70f158a5129d4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.915Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "type",
+    "fileUrl",
+    "fileSize",
+    "status",
+    "errorMessage",
+    "startedAt",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

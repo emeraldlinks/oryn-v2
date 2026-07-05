@@ -1,0 +1,30 @@
+{
+  "name": "Quote__937abd884263",
+  "modelName": "Quote",
+  "tableName": "quotes",
+  "schemaHash": "937abd884263bf700a3e2feb25e6ee0bd35bc5d1a67a6846cb7917e0cf5b5b99",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.416Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "quoteNumber",
+    "status",
+    "subtotal",
+    "taxRate",
+    "taxAmount",
+    "discountAmount",
+    "total",
+    "validUntil",
+    "sentAt",
+    "acceptedAt",
+    "notes",
+    "terms",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "lineItems"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "InternalComment__6613719afd33",
+  "modelName": "InternalComment",
+  "tableName": "internal_comments",
+  "schemaHash": "6613719afd33f89a5a90089cf19be9952e91608c5787dcf72b17070987fb3cb8",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.067Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "entityType",
+    "entityId",
+    "bodyHtml",
+    "mentions",
+    "editedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

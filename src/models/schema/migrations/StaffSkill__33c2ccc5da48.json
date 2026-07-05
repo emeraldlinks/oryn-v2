@@ -1,0 +1,18 @@
+{
+  "name": "StaffSkill__33c2ccc5da48",
+  "modelName": "StaffSkill",
+  "tableName": "staff_skills",
+  "schemaHash": "33c2ccc5da48200312f4a8cef9a54cd2d0d74e2292e0b0248a6154a520981848",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.565Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "category",
+    "description",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

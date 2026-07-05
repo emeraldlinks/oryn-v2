@@ -1,0 +1,21 @@
+{
+  "name": "PluginAuth__e03019b813ab",
+  "modelName": "PluginAuth",
+  "tableName": "plugin_auths",
+  "schemaHash": "e03019b813abf43d2989e31928d2d664ab299c2fa0374f22c458cca691dc911c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.376Z",
+  "fields": [
+    "id",
+    "pluginId",
+    "authType",
+    "label",
+    "description",
+    "config",
+    "fields",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "plugin"
+  ]
+}

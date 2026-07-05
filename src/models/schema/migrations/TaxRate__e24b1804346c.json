@@ -1,0 +1,19 @@
+{
+  "name": "TaxRate__e24b1804346c",
+  "modelName": "TaxRate",
+  "tableName": "tax_rates",
+  "schemaHash": "e24b1804346cedbe0ede0c47d97326dded90c0170d0c7fdf93953732b4f81d47",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.625Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "rate",
+    "region",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

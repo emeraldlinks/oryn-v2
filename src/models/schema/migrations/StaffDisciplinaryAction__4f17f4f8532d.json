@@ -1,0 +1,26 @@
+{
+  "name": "StaffDisciplinaryAction__4f17f4f8532d",
+  "modelName": "StaffDisciplinaryAction",
+  "tableName": "staff_disciplinary_actions",
+  "schemaHash": "4f17f4f8532d4fbef076160a98d54eeff5ddab021cf6f1b3a58b8e8d17567375",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.490Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "type",
+    "description",
+    "date",
+    "issuedById",
+    "severity",
+    "status",
+    "resolutionNotes",
+    "resolvedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "issuedBy"
+  ]
+}

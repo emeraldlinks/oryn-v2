@@ -1,0 +1,23 @@
+{
+  "name": "Branch__0a4019237b1c",
+  "modelName": "Branch",
+  "tableName": "branches",
+  "schemaHash": "0a4019237b1cc8c07395802ed9005b6a479cfdc4a04c0db4b8c84e9727a8ca1b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.934Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "address",
+    "city",
+    "country",
+    "phone",
+    "managerId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "manager",
+    "employees"
+  ]
+}

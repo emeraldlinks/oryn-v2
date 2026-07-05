@@ -1,0 +1,27 @@
+{
+  "name": "InventoryStock__697466b6bc07",
+  "modelName": "InventoryStock",
+  "tableName": "inventory_stocks",
+  "schemaHash": "697466b6bc0710de44744482c299017f3a67960289c8948a3511eb696fcbc7d0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.214Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "variantId",
+    "warehouseId",
+    "quantity",
+    "reservedQuantity",
+    "availableQuantity",
+    "location",
+    "bin",
+    "shelf",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item",
+    "variant",
+    "warehouse"
+  ]
+}

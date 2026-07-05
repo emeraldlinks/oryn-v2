@@ -1,0 +1,27 @@
+{
+  "name": "InventoryGoodsReceivedNote__a0182ac095a3",
+  "modelName": "InventoryGoodsReceivedNote",
+  "tableName": "inventory_goods_received_notes",
+  "schemaHash": "a0182ac095a36dcbb0dcadd388aa215c9c3afae665b231aa38109def92d1a480",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.096Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "poId",
+    "supplierId",
+    "warehouseId",
+    "receiptNumber",
+    "receivedDate",
+    "status",
+    "notes",
+    "createdById",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "purchaseOrder",
+    "supplier",
+    "warehouse",
+    "createdBy"
+  ]
+}

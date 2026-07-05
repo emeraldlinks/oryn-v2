@@ -1,0 +1,27 @@
+{
+  "name": "InventoryPurchaseOrderItem__f3284bf17e2d",
+  "modelName": "InventoryPurchaseOrderItem",
+  "tableName": "inventory_purchase_order_items",
+  "schemaHash": "f3284bf17e2d046ec74099cdea4a306de81827a191bad8b1dabe578b9a07d970",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.110Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "poId",
+    "itemId",
+    "variantId",
+    "quantity",
+    "unitCost",
+    "totalCost",
+    "quantityReceived",
+    "quantityOutstanding",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "purchaseOrder",
+    "item",
+    "variant"
+  ]
+}

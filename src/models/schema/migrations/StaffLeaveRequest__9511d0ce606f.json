@@ -1,0 +1,27 @@
+{
+  "name": "StaffLeaveRequest__9511d0ce606f",
+  "modelName": "StaffLeaveRequest",
+  "tableName": "staff_leave_requests",
+  "schemaHash": "9511d0ce606f2043c7aae7f58ec01b43fbdba53887cbcf771ca7ffc2f650e84a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.507Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "leaveTypeId",
+    "startDate",
+    "endDate",
+    "totalDays",
+    "reason",
+    "status",
+    "approvedById",
+    "approvedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "leaveType",
+    "approvedBy"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Product__1407683986d6",
+  "modelName": "Product",
+  "tableName": "products",
+  "schemaHash": "1407683986d6a0a46414dacdb11d17528eaa9e91eb006fc93b0d5ba99f5ea710",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.388Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "sku",
+    "description",
+    "price",
+    "currency",
+    "stock",
+    "category",
+    "imageUrl",
+    "isService",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "orderItems"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "TicketMessage__426b8069e06b",
+  "modelName": "TicketMessage",
+  "tableName": "ticket_messages",
+  "schemaHash": "426b8069e06b3f8baa2b06839441638b013a4aab556f184974c6322ab5e12081",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.642Z",
+  "fields": [
+    "id",
+    "ticketId",
+    "userId",
+    "body",
+    "isFromClient",
+    "createdAt",
+    "updatedAt",
+    "ticket",
+    "user"
+  ]
+}

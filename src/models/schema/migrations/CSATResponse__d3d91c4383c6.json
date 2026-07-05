@@ -1,0 +1,21 @@
+{
+  "name": "CSATResponse__d3d91c4383c6",
+  "modelName": "CSATResponse",
+  "tableName": "csat_responses",
+  "schemaHash": "d3d91c4383c671340b9711992050681ee6196adf0033db902d20f20661d696d4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.989Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "ticketId",
+    "score",
+    "comment",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "ticket"
+  ]
+}

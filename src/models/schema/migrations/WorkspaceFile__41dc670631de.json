@@ -1,0 +1,26 @@
+{
+  "name": "WorkspaceFile__41dc670631de",
+  "modelName": "WorkspaceFile",
+  "tableName": "workspace_files",
+  "schemaHash": "41dc670631de9e737fb76477a131516f3306e0670a27858514434ac296826f1f",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.726Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "uploadedById",
+    "fileName",
+    "fileType",
+    "fileSize",
+    "fileUrl",
+    "cloudinaryPublicId",
+    "description",
+    "folder",
+    "tags",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "uploadedBy"
+  ]
+}

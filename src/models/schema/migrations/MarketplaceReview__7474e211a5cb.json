@@ -1,0 +1,19 @@
+{
+  "name": "MarketplaceReview__7474e211a5cb",
+  "modelName": "MarketplaceReview",
+  "tableName": "marketplace_reviews",
+  "schemaHash": "7474e211a5cbb76f122c864a680f3bdad75fe0c7426a322ff7eed88a2f4d8e0d",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.305Z",
+  "fields": [
+    "id",
+    "listingId",
+    "userId",
+    "rating",
+    "content",
+    "createdAt",
+    "updatedAt",
+    "listing",
+    "user"
+  ]
+}

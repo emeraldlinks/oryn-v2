@@ -1,0 +1,24 @@
+{
+  "name": "DepartmentModule__c417c1405ee7",
+  "modelName": "DepartmentModule",
+  "tableName": "department_modules",
+  "schemaHash": "c417c1405ee795a85288c05be8e151d96d4cec0a5710bd60f77e7b649548dc68",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.011Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "key",
+    "name",
+    "description",
+    "icon",
+    "category",
+    "href",
+    "isActive",
+    "sortOrder",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "assignments"
+  ]
+}

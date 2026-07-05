@@ -1,0 +1,20 @@
+{
+  "name": "LeadScoreRule__b6d4ef512bda",
+  "modelName": "LeadScoreRule",
+  "tableName": "lead_score_rules",
+  "schemaHash": "b6d4ef512bda81de7678838ace9948424dab512e64a6ac13e87a541c503e8b16",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.276Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "entityType",
+    "conditions",
+    "scoreValue",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

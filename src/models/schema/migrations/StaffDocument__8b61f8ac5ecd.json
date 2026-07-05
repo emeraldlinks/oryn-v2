@@ -1,0 +1,24 @@
+{
+  "name": "StaffDocument__8b61f8ac5ecd",
+  "modelName": "StaffDocument",
+  "tableName": "staff_documents",
+  "schemaHash": "8b61f8ac5ecd6ad207d580cf2574af4d1803e4c76fc2917c91218591f07d6b2c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.494Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "type",
+    "name",
+    "fileUrl",
+    "status",
+    "expiryDate",
+    "signedAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee"
+  ]
+}

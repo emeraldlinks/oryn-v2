@@ -1,0 +1,26 @@
+{
+  "name": "EmailDelivery__f996ed76faad",
+  "modelName": "EmailDelivery",
+  "tableName": "email_deliveries",
+  "schemaHash": "f996ed76faad6ea100ad779a5781fd57a56fc5022894fb7ea974e6e904c4d494",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.024Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "recipient",
+    "subject",
+    "status",
+    "errorMessage",
+    "openedAt",
+    "clickedAt",
+    "openCount",
+    "clickCount",
+    "metadata",
+    "sentById",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "sentBy"
+  ]
+}

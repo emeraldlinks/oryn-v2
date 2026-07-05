@@ -1,0 +1,23 @@
+{
+  "name": "Task__fca00ce25eb9",
+  "modelName": "Task",
+  "tableName": "tasks",
+  "schemaHash": "fca00ce25eb990b2b55c2952a5e3bb797c08e7a868001040b34064cd1e2c6ec2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.624Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "description",
+    "status",
+    "priority",
+    "due",
+    "assignedTo",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "assignee"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "PushNotification__6d900e88ddcc",
+  "modelName": "PushNotification",
+  "tableName": "push_notifications",
+  "schemaHash": "6d900e88ddcc339ee815fa69902c6af2cd04ecca5bdebb2d01de7e6f5f74cb27",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.414Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "title",
+    "body",
+    "data",
+    "status",
+    "sentAt",
+    "readAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

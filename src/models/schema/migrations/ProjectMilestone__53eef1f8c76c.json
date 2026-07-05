@@ -1,0 +1,22 @@
+{
+  "name": "ProjectMilestone__53eef1f8c76c",
+  "modelName": "ProjectMilestone",
+  "tableName": "project_milestones",
+  "schemaHash": "53eef1f8c76c2d2b9127a96d7c4288b1c5866af28d447e9884db33bc2eaaf6fa",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.401Z",
+  "fields": [
+    "id",
+    "projectId",
+    "workspaceId",
+    "name",
+    "description",
+    "dueDate",
+    "status",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "project",
+    "tasks"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "InventoryCategory__e6b51b83c083",
+  "modelName": "InventoryCategory",
+  "tableName": "inventory_categories",
+  "schemaHash": "e6b51b83c083a966d5fba6ca33a9685eb0d76016596299431aac661940d09914",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.087Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "slug",
+    "description",
+    "parentId",
+    "imageUrl",
+    "sortOrder",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "parent",
+    "children"
+  ]
+}

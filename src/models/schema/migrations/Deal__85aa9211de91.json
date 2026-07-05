@@ -1,0 +1,33 @@
+{
+  "name": "Deal__85aa9211de91",
+  "modelName": "Deal",
+  "tableName": "deals",
+  "schemaHash": "85aa9211de919059612a2f8a65e3870196377c6a7af58d5dc099bab07103c79a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.007Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "title",
+    "value",
+    "currency",
+    "stage",
+    "probability",
+    "expectedCloseDate",
+    "assignedTo",
+    "branchId",
+    "wonAt",
+    "lostAt",
+    "lostReason",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "contact",
+    "assignee",
+    "activities",
+    "meetings"
+  ]
+}

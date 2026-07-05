@@ -1,0 +1,21 @@
+{
+  "name": "AIConversation__62a9ae8d3cef",
+  "modelName": "AIConversation",
+  "tableName": "ai_conversations",
+  "schemaHash": "62a9ae8d3cef20f5484fecb0cba79f073807fc1883562f518609c1e49cddd023",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.878Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "title",
+    "messages",
+    "provider",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

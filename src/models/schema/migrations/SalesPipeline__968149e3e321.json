@@ -1,0 +1,20 @@
+{
+  "name": "SalesPipeline__968149e3e321",
+  "modelName": "SalesPipeline",
+  "tableName": "sales_pipelines",
+  "schemaHash": "968149e3e321c074929b06098b64eb30c82373ac9edbd4ad3ff0336f8e13dfe1",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.427Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "stages",
+    "isDefault",
+    "active",
+    "sortOrder",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "EmailCampaign__171966d23bfa",
+  "modelName": "EmailCampaign",
+  "tableName": "email_campaigns",
+  "schemaHash": "171966d23bfac9cfd72752d540f21a06d03bdb0577500e030c6b47a2ecb45933",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.020Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "templateId",
+    "name",
+    "subject",
+    "bodyHtml",
+    "status",
+    "sentAt",
+    "scheduledAt",
+    "recipientCount",
+    "openCount",
+    "clickCount",
+    "targetFilters",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "template"
+  ]
+}

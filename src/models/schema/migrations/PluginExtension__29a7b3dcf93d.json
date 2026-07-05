@@ -1,0 +1,19 @@
+{
+  "name": "PluginExtension__29a7b3dcf93d",
+  "modelName": "PluginExtension",
+  "tableName": "plugin_extensions",
+  "schemaHash": "29a7b3dcf93d13e33df709db479065b1cd8828a3a30d79e14a2d302de37fb2a2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.383Z",
+  "fields": [
+    "id",
+    "pluginId",
+    "extensionType",
+    "name",
+    "config",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "plugin"
+  ]
+}

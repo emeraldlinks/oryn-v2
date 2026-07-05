@@ -1,0 +1,21 @@
+{
+  "name": "PaymentGateway__412ea066492c",
+  "modelName": "PaymentGateway",
+  "tableName": "payment_gateways",
+  "schemaHash": "412ea066492cb0ae1f6b2e2104e05b8800b075f42eb8e96ce5a4e78c83c09679",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.352Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "provider",
+    "apiKey",
+    "apiSecret",
+    "webhookSecret",
+    "active",
+    "isDefault",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

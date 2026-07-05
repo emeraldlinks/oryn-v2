@@ -1,0 +1,25 @@
+{
+  "name": "StaffTrainingEnrollment__7f8bd1dfa6a7",
+  "modelName": "StaffTrainingEnrollment",
+  "tableName": "staff_training_enrollments",
+  "schemaHash": "7f8bd1dfa6a7bc8bfd333ae28f6e61d3f5466c3d456fbc872154fe123f89d08c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.598Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "courseId",
+    "enrolledAt",
+    "status",
+    "completedAt",
+    "score",
+    "certificateUrl",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "course"
+  ]
+}

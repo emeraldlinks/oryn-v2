@@ -1,0 +1,23 @@
+{
+  "name": "UTMLink__9b6d0730020c",
+  "modelName": "UTMLink",
+  "tableName": "utm_links",
+  "schemaHash": "9b6d0730020c8c17d622f6dc9b7a0a1ffcb6a5f41776ff86c65db09ec8bea90e",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.669Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "sourceUrl",
+    "targetUrl",
+    "campaign",
+    "source",
+    "medium",
+    "content",
+    "term",
+    "clicks",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

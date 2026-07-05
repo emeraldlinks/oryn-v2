@@ -1,0 +1,21 @@
+{
+  "name": "EmailTemplate__7fd57db6c399",
+  "modelName": "EmailTemplate",
+  "tableName": "email_templates",
+  "schemaHash": "7fd57db6c39952ec7d59ef944d1e9c75a02441e06ea07e97b7dd0e3a52f16057",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.028Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "subject",
+    "bodyHtml",
+    "variables",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "campaigns"
+  ]
+}

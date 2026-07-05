@@ -1,0 +1,21 @@
+{
+  "name": "LanguagePack__98a530f0a609",
+  "modelName": "LanguagePack",
+  "tableName": "language_packs",
+  "schemaHash": "98a530f0a6090c2e1b7158548075e78985348f64d2e2757aa5f05ee5efc8644d",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.269Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "locale",
+    "name",
+    "nativeName",
+    "isRtl",
+    "isDefault",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

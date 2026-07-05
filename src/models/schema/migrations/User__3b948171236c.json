@@ -1,0 +1,31 @@
+{
+  "name": "User__3b948171236c",
+  "modelName": "User",
+  "tableName": "users",
+  "schemaHash": "3b948171236c5c05bdb0e94373bec015587876fd3cc5ee26ed6d4e13a8b56993",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.657Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "email",
+    "passwordHash",
+    "role",
+    "avatarUrl",
+    "lastLoginAt",
+    "emailVerified",
+    "resetToken",
+    "resetTokenExpiresAt",
+    "preferences",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "activities",
+    "employeeProfile",
+    "calls",
+    "meetings",
+    "notifications"
+  ]
+}

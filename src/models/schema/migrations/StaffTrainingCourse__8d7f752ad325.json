@@ -1,0 +1,23 @@
+{
+  "name": "StaffTrainingCourse__8d7f752ad325",
+  "modelName": "StaffTrainingCourse",
+  "tableName": "staff_training_courses",
+  "schemaHash": "8d7f752ad325503f8513b0898991cd7c0c7a40b661b653b0e8e5232132fc1bc7",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.589Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "description",
+    "provider",
+    "duration",
+    "cost",
+    "certificationOffered",
+    "isMandatory",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

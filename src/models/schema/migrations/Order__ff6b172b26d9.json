@@ -1,0 +1,24 @@
+{
+  "name": "Order__ff6b172b26d9",
+  "modelName": "Order",
+  "tableName": "orders",
+  "schemaHash": "ff6b172b26d9bb567f4998bc0360d4f1164606a41dac3736a7a0f828ce5727a5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.346Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "status",
+    "totalAmount",
+    "currency",
+    "paidAt",
+    "branchId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "items",
+    "invoice"
+  ]
+}

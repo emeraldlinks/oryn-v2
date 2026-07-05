@@ -1,0 +1,24 @@
+{
+  "name": "CommissionEarning__aff11325cd39",
+  "modelName": "CommissionEarning",
+  "tableName": "commission_earnings",
+  "schemaHash": "aff11325cd394a7ce323c9675d7cbf3ee1772d2169b2c70c2600ad92355ca869",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.973Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "dealId",
+    "planId",
+    "amount",
+    "status",
+    "paidAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user",
+    "deal",
+    "plan"
+  ]
+}

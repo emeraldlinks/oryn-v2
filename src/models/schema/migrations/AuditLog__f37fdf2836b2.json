@@ -1,0 +1,21 @@
+{
+  "name": "AuditLog__f37fdf2836b2",
+  "modelName": "AuditLog",
+  "tableName": "audit_logs",
+  "schemaHash": "f37fdf2836b20d3c561227f66185c01951c233e5702e8b3e5cae25317d60c86b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.896Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "action",
+    "entity",
+    "entityId",
+    "meta",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

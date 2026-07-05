@@ -1,0 +1,28 @@
+{
+  "name": "BackgroundJob__5e4f131f14d4",
+  "modelName": "BackgroundJob",
+  "tableName": "background_jobs",
+  "schemaHash": "5e4f131f14d4eb76252da61b1b1ab22e776108602db5728d123b1f56d04a2fee",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.912Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "type",
+    "payload",
+    "result",
+    "status",
+    "errorMessage",
+    "attempts",
+    "maxAttempts",
+    "scheduledAt",
+    "startedAt",
+    "completedAt",
+    "nextRetryAt",
+    "userId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

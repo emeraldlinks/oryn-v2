@@ -1,0 +1,20 @@
+{
+  "name": "WorkflowTemplate__65ba651a7b07",
+  "modelName": "WorkflowTemplate",
+  "tableName": "workflow_templates",
+  "schemaHash": "65ba651a7b07c57da6d6874c3c1dd140230304522869f169e65a0774164c4f88",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.712Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "definition",
+    "category",
+    "usageCount",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

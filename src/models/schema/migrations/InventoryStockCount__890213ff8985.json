@@ -1,0 +1,25 @@
+{
+  "name": "InventoryStockCount__890213ff8985",
+  "modelName": "InventoryStockCount",
+  "tableName": "inventory_stock_counts",
+  "schemaHash": "890213ff89858e168b14dd9f266893154be50be1e2452230b4bf65bde9b466ce",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.221Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "warehouseId",
+    "countDate",
+    "status",
+    "createdById",
+    "verifiedById",
+    "verifiedAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "warehouse",
+    "createdBy",
+    "verifiedBy"
+  ]
+}

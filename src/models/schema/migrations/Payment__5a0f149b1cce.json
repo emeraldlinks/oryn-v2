@@ -1,0 +1,23 @@
+{
+  "name": "Payment__5a0f149b1cce",
+  "modelName": "Payment",
+  "tableName": "payments",
+  "schemaHash": "5a0f149b1cceabeb0268689bdcab10f1b06b0e5d817dfcdd2da3bd4a505fe27d",
+  "batch": 7,
+  "appliedAt": "2026-07-04T02:34:17.627Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "paymentGateway",
+    "paymentGatewayPaymentId",
+    "paymentGatewayOrderId",
+    "paymentGatewaySignature",
+    "amount",
+    "currency",
+    "isRefunded",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

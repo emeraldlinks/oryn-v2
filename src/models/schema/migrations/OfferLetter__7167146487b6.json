@@ -1,0 +1,29 @@
+{
+  "name": "OfferLetter__7167146487b6",
+  "modelName": "OfferLetter",
+  "tableName": "offer_letters",
+  "schemaHash": "7167146487b6c9e061fbc9f3b448733e1fde8e2113192c238afa23bcfb9055a8",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.329Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "applicationId",
+    "approvedById",
+    "offeredSalary",
+    "currency",
+    "startDate",
+    "terms",
+    "benefits",
+    "status",
+    "sentAt",
+    "respondedAt",
+    "signedDocumentUrl",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "application",
+    "approvedBy"
+  ]
+}

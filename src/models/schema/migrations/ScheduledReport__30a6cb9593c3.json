@@ -1,0 +1,21 @@
+{
+  "name": "ScheduledReport__30a6cb9593c3",
+  "modelName": "ScheduledReport",
+  "tableName": "scheduled_reports",
+  "schemaHash": "30a6cb9593c3f3509519b61b0c3a2fd49b3ead04f0014f60637497e95b241888",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.431Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "config",
+    "frequency",
+    "recipients",
+    "active",
+    "lastSentAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

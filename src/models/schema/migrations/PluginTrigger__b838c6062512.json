@@ -1,0 +1,22 @@
+{
+  "name": "PluginTrigger__b838c6062512",
+  "modelName": "PluginTrigger",
+  "tableName": "plugin_triggers",
+  "schemaHash": "b838c60625124cfe9687d0bdc89a263a06fd9fd13f4b48127fffe5548583fba0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.385Z",
+  "fields": [
+    "id",
+    "pluginId",
+    "workspaceId",
+    "triggerType",
+    "displayName",
+    "description",
+    "configSchema",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "plugin",
+    "workspace"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Asset__9f785ab659c6",
+  "modelName": "Asset",
+  "tableName": "assets",
+  "schemaHash": "9f785ab659c6a9057e6cdee644ea057aedc6bc7f18c0aa03bf9a3b8286acdad4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.890Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "name",
+    "type",
+    "purchaseDate",
+    "warrantyEnd",
+    "value",
+    "metadata",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact"
+  ]
+}

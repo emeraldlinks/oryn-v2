@@ -1,0 +1,20 @@
+{
+  "name": "SocialReply__b10c4694ed56",
+  "modelName": "SocialReply",
+  "tableName": "social_replies",
+  "schemaHash": "b10c4694ed56ff26b7a003644334775969afce2a55bbc87500da662cf96bae53",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.474Z",
+  "fields": [
+    "id",
+    "socialPostId",
+    "platformCommentId",
+    "authorName",
+    "content",
+    "repliedContent",
+    "repliedAt",
+    "createdAt",
+    "updatedAt",
+    "post"
+  ]
+}

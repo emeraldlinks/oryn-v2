@@ -1,0 +1,26 @@
+{
+  "name": "AIAction__47cf670cf684",
+  "modelName": "AIAction",
+  "tableName": "ai_actions",
+  "schemaHash": "47cf670cf684a8eb25797de35c2be30dd4250b3124d84b18208faec8b7285148",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.862Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "conversationId",
+    "botConnectionId",
+    "actionType",
+    "actionPayload",
+    "result",
+    "status",
+    "errorMessage",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user",
+    "conversation",
+    "botConnection"
+  ]
+}

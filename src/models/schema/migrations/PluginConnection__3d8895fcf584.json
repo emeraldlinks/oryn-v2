@@ -1,0 +1,31 @@
+{
+  "name": "PluginConnection__3d8895fcf584",
+  "modelName": "PluginConnection",
+  "tableName": "plugin_connections",
+  "schemaHash": "3d8895fcf584537145f2bd03faaba0530544e660497924594fc3d889ef745861",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.382Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "pluginId",
+    "name",
+    "authType",
+    "credentials",
+    "accessToken",
+    "refreshToken",
+    "tokenExpiresAt",
+    "scopes",
+    "apiBaseUrl",
+    "metadata",
+    "active",
+    "lastTestedAt",
+    "lastTestResult",
+    "lastHealthCheckAt",
+    "healthStatus",
+    "createdAt",
+    "updatedAt",
+    "plugin",
+    "workspace"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "CompanyProfile__101fd2365b97",
+  "modelName": "CompanyProfile",
+  "tableName": "company_profiles",
+  "schemaHash": "101fd2365b9747082336d48cdc90ce547f9fe5bea0a391497ba42001834cbe0b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.979Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "companyName",
+    "logoUrl",
+    "logoBase64",
+    "tagline",
+    "address",
+    "phone",
+    "email",
+    "website",
+    "brandColor",
+    "letterheadTitle",
+    "letterheadSubtitle",
+    "letterheadFooter",
+    "letterheadLogoAlign",
+    "socialLinks",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "SalesGoal__595022aeda83",
+  "modelName": "SalesGoal",
+  "tableName": "sales_goals",
+  "schemaHash": "595022aeda8388c283624ce9ac4da0f1929f9fa59c2ad6340e3fcad49c976996",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.423Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "targetAmount",
+    "period",
+    "periodType",
+    "currency",
+    "achievedAmount",
+    "startDate",
+    "endDate",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

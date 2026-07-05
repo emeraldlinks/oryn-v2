@@ -1,0 +1,26 @@
+{
+  "name": "Message__2f115afdd59d",
+  "modelName": "Message",
+  "tableName": "messages",
+  "schemaHash": "2f115afdd59d5bd1d469e3081807530beccf042aa936a1e2c83caa8a336ae8d6",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.312Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "channel",
+    "direction",
+    "contactId",
+    "fromAddress",
+    "toAddress",
+    "subject",
+    "body",
+    "status",
+    "sentAt",
+    "readAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact"
+  ]
+}

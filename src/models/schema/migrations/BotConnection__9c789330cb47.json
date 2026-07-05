@@ -1,0 +1,29 @@
+{
+  "name": "BotConnection__9c789330cb47",
+  "modelName": "BotConnection",
+  "tableName": "bot_connections",
+  "schemaHash": "9c789330cb4741a9b0aa04b87a5206e5b93228a7df18a1d6e1a944d98428fd92",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.928Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "name",
+    "provider",
+    "apiKey",
+    "apiSecret",
+    "status",
+    "active",
+    "lastUsedAt",
+    "expiresAt",
+    "allowedActions",
+    "totalRequests",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "owner",
+    "actions"
+  ]
+}

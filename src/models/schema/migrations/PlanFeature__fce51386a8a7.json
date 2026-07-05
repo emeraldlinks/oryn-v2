@@ -1,0 +1,19 @@
+{
+  "name": "PlanFeature__fce51386a8a7",
+  "modelName": "PlanFeature",
+  "tableName": "plan_features",
+  "schemaHash": "fce51386a8a7a4df2caeeef5ae3a2c482342797f3b00aaddd49b731a86379ffa",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.360Z",
+  "fields": [
+    "id",
+    "planId",
+    "featureKey",
+    "featureName",
+    "description",
+    "isEnabled",
+    "createdAt",
+    "updatedAt",
+    "plan"
+  ]
+}

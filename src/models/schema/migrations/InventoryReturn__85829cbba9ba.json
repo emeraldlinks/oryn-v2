@@ -1,0 +1,24 @@
+{
+  "name": "InventoryReturn__85829cbba9ba",
+  "modelName": "InventoryReturn",
+  "tableName": "inventory_returns",
+  "schemaHash": "85829cbba9ba2e41f992b87a838041c9466874d062d342f4af0f02c1003b7383",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.211Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "supplierId",
+    "returnNumber",
+    "returnDate",
+    "status",
+    "reason",
+    "totalAmount",
+    "createdById",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "supplier",
+    "createdBy"
+  ]
+}

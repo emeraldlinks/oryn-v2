@@ -1,0 +1,23 @@
+{
+  "name": "HiringMetric__8b913807b526",
+  "modelName": "HiringMetric",
+  "tableName": "hiring_metrics",
+  "schemaHash": "8b913807b5268f2e693136c996579cfe16584b71f9efce65acd00264c8de9154",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.058Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "category",
+    "maxScore",
+    "weight",
+    "enabled",
+    "config",
+    "sortOrder",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

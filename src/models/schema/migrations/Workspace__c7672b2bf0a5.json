@@ -1,0 +1,26 @@
+{
+  "name": "Workspace__c7672b2bf0a5",
+  "modelName": "Workspace",
+  "tableName": "workspaces",
+  "schemaHash": "c7672b2bf0a5eccdf22dc9498da5100d50f5109d8436d2ba9ef6027a3d7b2068",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.719Z",
+  "fields": [
+    "id",
+    "name",
+    "slug",
+    "plan",
+    "active",
+    "settings",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "users",
+    "branches",
+    "contacts",
+    "deals",
+    "products",
+    "employees",
+    "tickets"
+  ]
+}

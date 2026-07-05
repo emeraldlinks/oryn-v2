@@ -1,0 +1,26 @@
+{
+  "name": "InventoryWarehouse__9477db26bb9b",
+  "modelName": "InventoryWarehouse",
+  "tableName": "inventory_warehouses",
+  "schemaHash": "9477db26bb9b230d814bfb19620156861dea09a4a4454c9c680a920477ffc71b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.237Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "code",
+    "address",
+    "city",
+    "state",
+    "country",
+    "phone",
+    "email",
+    "isActive",
+    "isPrimary",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace"
+  ]
+}

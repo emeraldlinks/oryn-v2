@@ -1,0 +1,21 @@
+{
+  "name": "LiveChatSettings__937388d69b57",
+  "modelName": "LiveChatSettings",
+  "tableName": "live_chat_settings",
+  "schemaHash": "937388d69b571abf0795e3b52c84ea89cda3976292a4098c5e2302ca04807ecb",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.288Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "enabled",
+    "widgetColor",
+    "welcomeMessage",
+    "awayMessage",
+    "collectEmail",
+    "showAgentNames",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

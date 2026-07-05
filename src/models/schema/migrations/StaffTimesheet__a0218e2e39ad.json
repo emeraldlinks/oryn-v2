@@ -1,0 +1,28 @@
+{
+  "name": "StaffTimesheet__a0218e2e39ad",
+  "modelName": "StaffTimesheet",
+  "tableName": "staff_timesheets",
+  "schemaHash": "a0218e2e39ad54e18a04ee16b6ac3865484e3650ed9745a220258da1d154fbc0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.583Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "date",
+    "clockIn",
+    "clockOut",
+    "breakDuration",
+    "totalHours",
+    "overtimeHours",
+    "status",
+    "approvedById",
+    "approvedAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "approvedBy"
+  ]
+}

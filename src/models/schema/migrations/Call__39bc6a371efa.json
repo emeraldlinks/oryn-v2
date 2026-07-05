@@ -1,0 +1,28 @@
+{
+  "name": "Call__39bc6a371efa",
+  "modelName": "Call",
+  "tableName": "calls",
+  "schemaHash": "39bc6a371efa53e20186bb9e4662cf04cdfac6b5eef0e04b0226753c62f581ea",
+  "batch": 3,
+  "appliedAt": "2026-07-04T02:07:30.517Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "userId",
+    "direction",
+    "phoneNumber",
+    "duration",
+    "recordingUrl",
+    "transcript",
+    "sentiment",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "dealId",
+    "outcome",
+    "workspace",
+    "contact",
+    "user"
+  ]
+}

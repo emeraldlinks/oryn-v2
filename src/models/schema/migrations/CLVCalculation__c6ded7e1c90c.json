@@ -1,0 +1,22 @@
+{
+  "name": "CLVCalculation__c6ded7e1c90c",
+  "modelName": "CLVCalculation",
+  "tableName": "clv_calculations",
+  "schemaHash": "c6ded7e1c90c0646cd7e10b40fda2d6955649ee2b44438585e03d649e28916d0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.969Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "averageOrderValue",
+    "purchaseFrequency",
+    "customerLifespan",
+    "clv",
+    "calculatedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact"
+  ]
+}

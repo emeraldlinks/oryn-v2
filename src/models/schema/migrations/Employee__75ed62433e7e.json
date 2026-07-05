@@ -1,0 +1,27 @@
+{
+  "name": "Employee__75ed62433e7e",
+  "modelName": "Employee",
+  "tableName": "employees",
+  "schemaHash": "75ed62433e7ea30fd2f520cf3baa873692b633651f436b1a21b5fd74ca3d1f34",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.036Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "branchId",
+    "departmentId",
+    "jobTitle",
+    "salary",
+    "startDate",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "user",
+    "branch",
+    "department",
+    "attendance",
+    "leaveRequests"
+  ]
+}

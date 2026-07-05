@@ -1,0 +1,20 @@
+{
+  "name": "SystemHealthMetric__86f6da01bf7f",
+  "modelName": "SystemHealthMetric",
+  "tableName": "system_health_metrics",
+  "schemaHash": "86f6da01bf7f0695e06f43a756a613a13cb48647a11945d1fedc232e5f8b7d5b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.617Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "metric",
+    "value",
+    "unit",
+    "tags",
+    "recordedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

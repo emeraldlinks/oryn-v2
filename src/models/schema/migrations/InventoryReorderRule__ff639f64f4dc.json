@@ -1,0 +1,27 @@
+{
+  "name": "InventoryReorderRule__ff639f64f4dc",
+  "modelName": "InventoryReorderRule",
+  "tableName": "inventory_reorder_rules",
+  "schemaHash": "ff639f64f4dca889ef280b517007bd855607a591c26dd57e87fd84a87ee5d92a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.206Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "variantId",
+    "warehouseId",
+    "minQuantity",
+    "maxQuantity",
+    "reorderPoint",
+    "reorderQuantity",
+    "leadTimeDays",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "item",
+    "variant",
+    "warehouse"
+  ]
+}

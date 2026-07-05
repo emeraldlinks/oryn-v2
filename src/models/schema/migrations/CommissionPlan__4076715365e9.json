@@ -1,0 +1,22 @@
+{
+  "name": "CommissionPlan__4076715365e9",
+  "modelName": "CommissionPlan",
+  "tableName": "commission_plans",
+  "schemaHash": "4076715365e90405e73777547f3daf7c707687b20172f8ce730c3fbd9aecf901",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.977Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "rateType",
+    "rateValue",
+    "minDealValue",
+    "maxDealValue",
+    "tiers",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

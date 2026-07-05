@@ -1,0 +1,24 @@
+{
+  "name": "WordpressPost__62168560fcaa",
+  "modelName": "WordpressPost",
+  "tableName": "wordpress_posts",
+  "schemaHash": "62168560fcaa06cd01a85e9d31c98af95bb19efc653f25973eed6d63fdf3e4af",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.690Z",
+  "fields": [
+    "id",
+    "wordpressSiteId",
+    "platformPostId",
+    "title",
+    "contentHtml",
+    "status",
+    "scheduledAt",
+    "publishedAt",
+    "categories",
+    "tags",
+    "featuredImageUrl",
+    "createdAt",
+    "updatedAt",
+    "site"
+  ]
+}

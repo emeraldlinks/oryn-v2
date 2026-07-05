@@ -1,0 +1,18 @@
+{
+  "name": "FormSubmission__cda579930854",
+  "modelName": "FormSubmission",
+  "tableName": "form_submissions",
+  "schemaHash": "cda5799308543976501a16245711e5db692b315851631ac5337a54580e83e179",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.048Z",
+  "fields": [
+    "id",
+    "formId",
+    "data",
+    "contactId",
+    "createdAt",
+    "updatedAt",
+    "form",
+    "contact"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "LandingPage__200f0c299d74",
+  "modelName": "LandingPage",
+  "tableName": "landing_pages",
+  "schemaHash": "200f0c299d740dbfd285cc6ec028dc4fae995823845f069ea0c762902651b531",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.264Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "slug",
+    "title",
+    "contentJson",
+    "published",
+    "views",
+    "conversions",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

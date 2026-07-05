@@ -1,0 +1,27 @@
+{
+  "name": "Message__a076c755ac91",
+  "modelName": "Message",
+  "tableName": "messages",
+  "schemaHash": "a076c755ac91fe7c62ae81269b2b3b3eb547ff743e96bbae46ca201630347f20",
+  "batch": 8,
+  "appliedAt": "2026-07-04T02:39:38.277Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "channel",
+    "direction",
+    "contactId",
+    "fromAddress",
+    "toAddress",
+    "subject",
+    "body",
+    "status",
+    "sentAt",
+    "readAt",
+    "createdAt",
+    "updatedAt",
+    "externalId",
+    "workspace",
+    "contact"
+  ]
+}

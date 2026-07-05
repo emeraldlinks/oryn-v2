@@ -1,0 +1,27 @@
+{
+  "name": "EmailConfig__b7886e31f329",
+  "modelName": "EmailConfig",
+  "tableName": "email_configs",
+  "schemaHash": "b7886e31f329c5eb802ff01421d8fdb0abe5d845bd22ad4b9906d9cdede9b93f",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.022Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "smtpHost",
+    "smtpPort",
+    "smtpUser",
+    "smtpPass",
+    "fromName",
+    "fromEmail",
+    "useEnvFallback",
+    "imapHost",
+    "imapPort",
+    "imapSecure",
+    "imapUser",
+    "imapPass",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

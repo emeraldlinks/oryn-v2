@@ -1,0 +1,25 @@
+{
+  "name": "AIApiKey__f1f9f56fb6a0",
+  "modelName": "AIApiKey",
+  "tableName": "ai_api_keys",
+  "schemaHash": "f1f9f56fb6a0f389658c39713a03fefa00f9044cef161bc3cf2fa74daf91ee7a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.872Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "provider",
+    "apiKey",
+    "baseUrl",
+    "modelName",
+    "systemPrompt",
+    "scope",
+    "active",
+    "lastUsedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

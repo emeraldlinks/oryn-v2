@@ -1,0 +1,23 @@
+{
+  "name": "QuoteLineItem__e9190a1b091d",
+  "modelName": "QuoteLineItem",
+  "tableName": "quote_line_items",
+  "schemaHash": "e9190a1b091d0c1ba4d3fdf38815229b8d0ad075d95981eb3338ac38369108b3",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.418Z",
+  "fields": [
+    "id",
+    "quoteId",
+    "productId",
+    "quantity",
+    "unitPrice",
+    "discountPercent",
+    "discountAmount",
+    "total",
+    "description",
+    "createdAt",
+    "updatedAt",
+    "quote",
+    "product"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "PluginWebhook__acd33aad72b6",
+  "modelName": "PluginWebhook",
+  "tableName": "plugin_webhooks",
+  "schemaHash": "acd33aad72b6b34e059587954400d05eeaa3e4d81627c9edcca2c2ddbfec0f1a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.387Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "pluginId",
+    "triggerType",
+    "webhookUrl",
+    "status",
+    "headers",
+    "config",
+    "lastDeliveryAt",
+    "deliveryCount",
+    "failureCount",
+    "lastError",
+    "verificationToken",
+    "verified",
+    "createdAt",
+    "updatedAt",
+    "plugin",
+    "workspace"
+  ]
+}

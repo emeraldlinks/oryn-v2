@@ -1,0 +1,23 @@
+{
+  "name": "Bot__f1d489d4f5c5",
+  "modelName": "Bot",
+  "tableName": "bots",
+  "schemaHash": "f1d489d4f5c5096f4a40683ff634f5f47bf76073e56d3f475d51065aa13f1c27",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.923Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "channel",
+    "triggerKeywords",
+    "responseTemplate",
+    "aiModel",
+    "config",
+    "active",
+    "totalConversations",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

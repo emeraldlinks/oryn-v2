@@ -1,0 +1,19 @@
+{
+  "name": "Territory__b547f54e08ad",
+  "modelName": "Territory",
+  "tableName": "territories",
+  "schemaHash": "b547f54e08ad727f86ec2b0f4e45d562d92ac45be8f2edf6bb93c0141b7e9ecd",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.631Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "regions",
+    "managerId",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "manager"
+  ]
+}

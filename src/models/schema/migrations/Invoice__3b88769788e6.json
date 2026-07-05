@@ -1,0 +1,25 @@
+{
+  "name": "Invoice__3b88769788e6",
+  "modelName": "Invoice",
+  "tableName": "invoices",
+  "schemaHash": "3b88769788e67fc09c5b0f98b125a7920959bf04bb6e1a6672ea2948540dd8db",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.247Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "orderId",
+    "contactId",
+    "status",
+    "dueDate",
+    "totalAmount",
+    "paidAt",
+    "pdfUrl",
+    "invoiceNumber",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "order",
+    "contact"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "BrandingConfig__25ebf4331096",
+  "modelName": "BrandingConfig",
+  "tableName": "branding_configs",
+  "schemaHash": "25ebf43310962ad7243d911983334c65fb793c471dd7287a898991e76034ed20",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.936Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "logoUrl",
+    "primaryColor",
+    "secondaryColor",
+    "faviconUrl",
+    "customCss",
+    "customJs",
+    "companyName",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

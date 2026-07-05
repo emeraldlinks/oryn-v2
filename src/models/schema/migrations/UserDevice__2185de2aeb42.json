@@ -1,0 +1,21 @@
+{
+  "name": "UserDevice__2185de2aeb42",
+  "modelName": "UserDevice",
+  "tableName": "user_devices",
+  "schemaHash": "2185de2aeb423c3bb976c73fc3ff079dcbe6db912dba8c73a749e853747776a8",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.664Z",
+  "fields": [
+    "id",
+    "userId",
+    "deviceName",
+    "deviceType",
+    "userAgent",
+    "ipAddress",
+    "lastUsedAt",
+    "trusted",
+    "createdAt",
+    "updatedAt",
+    "user"
+  ]
+}

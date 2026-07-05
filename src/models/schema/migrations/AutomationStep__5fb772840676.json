@@ -1,0 +1,28 @@
+{
+  "name": "AutomationStep__5fb772840676",
+  "modelName": "AutomationStep",
+  "tableName": "automation_steps",
+  "schemaHash": "5fb772840676baa70a5812b61c38d96b74b1e6f1af672dcd2c4eb657b11bc9a0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.909Z",
+  "fields": [
+    "id",
+    "runId",
+    "stepOrder",
+    "stepType",
+    "stepLabel",
+    "actionType",
+    "pluginId",
+    "config",
+    "input",
+    "output",
+    "error",
+    "status",
+    "duration",
+    "startedAt",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "run"
+  ]
+}

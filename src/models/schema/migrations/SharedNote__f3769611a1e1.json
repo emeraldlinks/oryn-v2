@@ -1,0 +1,20 @@
+{
+  "name": "SharedNote__f3769611a1e1",
+  "modelName": "SharedNote",
+  "tableName": "shared_notes",
+  "schemaHash": "f3769611a1e12655c89a161d0e905bc5b06f3770f33684433b84612861b2c2d4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.449Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "bodyHtml",
+    "sharedWith",
+    "createdBy",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "creator"
+  ]
+}

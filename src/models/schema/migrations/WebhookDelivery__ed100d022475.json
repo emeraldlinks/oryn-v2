@@ -1,0 +1,25 @@
+{
+  "name": "WebhookDelivery__ed100d022475",
+  "modelName": "WebhookDelivery",
+  "tableName": "webhook_deliveries",
+  "schemaHash": "ed100d0224753bce44672d6427bb57bebdfddcd1d4e47a7ebcb3a59c46810b08",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.670Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "endpointId",
+    "status",
+    "httpStatus",
+    "requestHeaders",
+    "requestBody",
+    "responseHeaders",
+    "responseBody",
+    "errorMessage",
+    "durationMs",
+    "nextRetryAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

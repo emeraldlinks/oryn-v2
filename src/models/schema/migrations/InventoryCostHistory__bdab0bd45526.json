@@ -1,0 +1,26 @@
+{
+  "name": "InventoryCostHistory__bdab0bd45526",
+  "modelName": "InventoryCostHistory",
+  "tableName": "inventory_cost_histories",
+  "schemaHash": "bdab0bd45526b908eb09fa0adafe0587c2ef9b9d33a406c25f7d3d3761eee20c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.090Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "itemId",
+    "variantId",
+    "oldCost",
+    "newCost",
+    "changedById",
+    "reason",
+    "reference",
+    "referenceId",
+    "createdAt",
+    "workspace",
+    "item",
+    "variant",
+    "changedBy",
+    "updatedAt"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "PaystackPayment__dd3b4160888f",
+  "modelName": "PaystackPayment",
+  "tableName": "paystack_payments",
+  "schemaHash": "dd3b4160888f3e13784c71e04e31409c6dfa966d72dd04740a4c76ab5863ad1b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.356Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "invoiceId",
+    "reference",
+    "accessCode",
+    "status",
+    "amount",
+    "currency",
+    "gatewayResponse",
+    "paidAt",
+    "authorizationUrl",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "invoice"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ChatMessage__d61c8a602292",
+  "modelName": "ChatMessage",
+  "tableName": "chat_messages",
+  "schemaHash": "d61c8a6022927350e7c0d1da3ee80fc4ea3b15a99b17399e2c88bc992dc992c7",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.963Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "conversationId",
+    "conversationType",
+    "visitorId",
+    "visitorName",
+    "visitorEmail",
+    "contactId",
+    "userId",
+    "body",
+    "sender",
+    "fileUrl",
+    "fileName",
+    "readAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "user"
+  ]
+}

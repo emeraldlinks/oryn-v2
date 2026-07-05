@@ -1,0 +1,23 @@
+{
+  "name": "StaffEmployeeSkill__e8124bae2777",
+  "modelName": "StaffEmployeeSkill",
+  "tableName": "staff_employee_skills",
+  "schemaHash": "e8124bae27778251d9aec36fc0c33a5dabf3c5fcf5a10391973eb34ffa772b0b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.496Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "skillId",
+    "proficiencyLevel",
+    "yearsOfExperience",
+    "isPrimary",
+    "lastUsedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "skill"
+  ]
+}

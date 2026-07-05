@@ -1,0 +1,27 @@
+{
+  "name": "AdCampaign__36a0ebc4be86",
+  "modelName": "AdCampaign",
+  "tableName": "ad_campaigns",
+  "schemaHash": "36a0ebc4be86808aa6b0cd2933d273895c46a647ccb468ff14fd1320611b2d0e",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.855Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "socialAccountId",
+    "platformCampaignId",
+    "name",
+    "objective",
+    "status",
+    "budget",
+    "spent",
+    "impressions",
+    "clicks",
+    "conversions",
+    "startDate",
+    "endDate",
+    "createdAt",
+    "updatedAt",
+    "socialAccount"
+  ]
+}

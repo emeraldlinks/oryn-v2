@@ -1,0 +1,21 @@
+{
+  "name": "HealthScore__fe2a55dd26b6",
+  "modelName": "HealthScore",
+  "tableName": "health_scores",
+  "schemaHash": "fe2a55dd26b6f73045c5c66e599539e4d31e9a6e212e002dba8e918270ac7d02",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.056Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "score",
+    "category",
+    "notes",
+    "factors",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact"
+  ]
+}

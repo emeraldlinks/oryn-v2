@@ -1,0 +1,23 @@
+{
+  "name": "StaffSchedule__edc4bb672d45",
+  "modelName": "StaffSchedule",
+  "tableName": "staff_schedules",
+  "schemaHash": "edc4bb672d455c024b1acac8b27c9b919aabf1a6be7e03bf95ce07a82fa9914b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.518Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "shiftId",
+    "startDate",
+    "endDate",
+    "isRecurring",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "shift"
+  ]
+}

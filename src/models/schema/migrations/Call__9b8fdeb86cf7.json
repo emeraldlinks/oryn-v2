@@ -1,0 +1,26 @@
+{
+  "name": "Call__9b8fdeb86cf7",
+  "modelName": "Call",
+  "tableName": "calls",
+  "schemaHash": "9b8fdeb86cf7576db47fdbea130f441136cb0bf3895028add7917f2973820a72",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.955Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "userId",
+    "direction",
+    "phoneNumber",
+    "duration",
+    "recordingUrl",
+    "transcript",
+    "sentiment",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "user"
+  ]
+}

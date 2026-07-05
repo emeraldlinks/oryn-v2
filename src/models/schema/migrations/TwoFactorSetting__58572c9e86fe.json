@@ -1,0 +1,19 @@
+{
+  "name": "TwoFactorSetting__58572c9e86fe",
+  "modelName": "TwoFactorSetting",
+  "tableName": "two_factor_settings",
+  "schemaHash": "58572c9e86fe7a13f8ae4effa350dd69fc7a6fd34901fd01f056e84d56178466",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.649Z",
+  "fields": [
+    "id",
+    "userId",
+    "enabled",
+    "secret",
+    "backupCodes",
+    "verifiedAt",
+    "createdAt",
+    "updatedAt",
+    "user"
+  ]
+}

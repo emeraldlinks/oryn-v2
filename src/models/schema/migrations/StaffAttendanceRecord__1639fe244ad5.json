@@ -1,0 +1,25 @@
+{
+  "name": "StaffAttendanceRecord__1639fe244ad5",
+  "modelName": "StaffAttendanceRecord",
+  "tableName": "staff_attendance_records",
+  "schemaHash": "1639fe244ad570761a0973df1e05268e6793372f063b8405e0d31a9107bb50f5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.477Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "date",
+    "status",
+    "clockIn",
+    "clockOut",
+    "lateMinutes",
+    "earlyDepartureMinutes",
+    "isExcused",
+    "reason",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee"
+  ]
+}

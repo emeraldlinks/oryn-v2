@@ -1,0 +1,22 @@
+{
+  "name": "StaffShift__9d8c7f57c7f3",
+  "modelName": "StaffShift",
+  "tableName": "staff_shifts",
+  "schemaHash": "9d8c7f57c7f351aff28a82e7a3b442ad11a3185fa8b59f272424e20804a7fbff",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.564Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "startTime",
+    "endTime",
+    "breakDuration",
+    "workingDays",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace"
+  ]
+}

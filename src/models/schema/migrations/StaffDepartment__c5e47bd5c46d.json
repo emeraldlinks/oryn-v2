@@ -1,0 +1,25 @@
+{
+  "name": "StaffDepartment__c5e47bd5c46d",
+  "modelName": "StaffDepartment",
+  "tableName": "staff_departments",
+  "schemaHash": "c5e47bd5c46dee39b44f1b091e018e56122c2ba5254cdff94f466ff8e1b14335",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.486Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "parentId",
+    "headEmployeeId",
+    "color",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "parent",
+    "children",
+    "employees"
+  ]
+}

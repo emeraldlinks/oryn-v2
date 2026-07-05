@@ -1,0 +1,22 @@
+{
+  "name": "ChurnPrediction__5c855d02febf",
+  "modelName": "ChurnPrediction",
+  "tableName": "churn_predictions",
+  "schemaHash": "5c855d02febf1c996765cbd0d19eef6df1a6f545ab872566980c1baca31bf288",
+  "batch": 5,
+  "appliedAt": "2026-07-04T02:18:55.954Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "riskScore",
+    "riskLevel",
+    "factors",
+    "predictedAt",
+    "createdAt",
+    "updatedAt",
+    "score",
+    "workspace",
+    "contact"
+  ]
+}

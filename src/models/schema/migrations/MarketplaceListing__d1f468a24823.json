@@ -1,0 +1,29 @@
+{
+  "name": "MarketplaceListing__d1f468a24823",
+  "modelName": "MarketplaceListing",
+  "tableName": "marketplace_listings",
+  "schemaHash": "d1f468a2482321c30b93d1dd779ce36712ca13f2710c07690ddb9b6c65650dbd",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.301Z",
+  "fields": [
+    "id",
+    "type",
+    "name",
+    "description",
+    "version",
+    "author",
+    "publisher",
+    "iconUrl",
+    "config",
+    "verified",
+    "published",
+    "installCount",
+    "rating",
+    "reviewCount",
+    "featured",
+    "categories",
+    "tags",
+    "createdAt",
+    "updatedAt"
+  ]
+}

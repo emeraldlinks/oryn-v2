@@ -1,0 +1,21 @@
+{
+  "name": "DepartmentModuleAssignment__2723d55280a7",
+  "modelName": "DepartmentModuleAssignment",
+  "tableName": "department_module_assignments",
+  "schemaHash": "2723d55280a7d6a68261b0285dddd2a1eeaaa896e76d2ab61058a4a236c95844",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.013Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "departmentId",
+    "moduleId",
+    "config",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "department",
+    "module"
+  ]
+}

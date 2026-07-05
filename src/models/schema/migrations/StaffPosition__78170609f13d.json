@@ -1,0 +1,25 @@
+{
+  "name": "StaffPosition__78170609f13d",
+  "modelName": "StaffPosition",
+  "tableName": "staff_positions",
+  "schemaHash": "78170609f13d6a328421a38e227748cd6c7e3e42cef8a8f8f18d60043da941f0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.514Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "departmentId",
+    "description",
+    "salaryMin",
+    "salaryMax",
+    "requirements",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "department",
+    "employees"
+  ]
+}

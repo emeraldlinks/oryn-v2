@@ -1,0 +1,18 @@
+{
+  "name": "WorkflowVersion__1938d9d197dd",
+  "modelName": "WorkflowVersion",
+  "tableName": "workflow_versions",
+  "schemaHash": "1938d9d197dd425e0c70db7fce279cde5b920f5fbe26781513cccb75a04303c9",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.716Z",
+  "fields": [
+    "id",
+    "workflowId",
+    "version",
+    "definition",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workflow"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "MarketingJourney__c355ea223bd6",
+  "modelName": "MarketingJourney",
+  "tableName": "marketing_journeys",
+  "schemaHash": "c355ea223bd620f81a1f7ca5350ee2bf56c5fdd5886d332ff6f3578108abdfde",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.293Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "status",
+    "triggers",
+    "steps",
+    "startedAt",
+    "completedAt",
+    "totalEntered",
+    "totalConverted",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

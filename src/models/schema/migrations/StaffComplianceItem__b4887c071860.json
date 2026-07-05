@@ -1,0 +1,20 @@
+{
+  "name": "StaffComplianceItem__b4887c071860",
+  "modelName": "StaffComplianceItem",
+  "tableName": "staff_compliance_items",
+  "schemaHash": "b4887c071860d00157ecff97812ec24fce0d21ca0c065636382f14656c9c0002",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.483Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "category",
+    "frequency",
+    "isMandatory",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

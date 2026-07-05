@@ -1,0 +1,23 @@
+{
+  "name": "CalendarSync__8942130af9cc",
+  "modelName": "CalendarSync",
+  "tableName": "calendar_syncs",
+  "schemaHash": "8942130af9ccf1c1fa66d9d30c4adeb30b29f4a8da7c7f5cbc1901319b033134",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.949Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "provider",
+    "accessToken",
+    "refreshToken",
+    "expiresAt",
+    "lastSyncedAt",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

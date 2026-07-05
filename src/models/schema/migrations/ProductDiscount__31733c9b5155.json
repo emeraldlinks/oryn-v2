@@ -1,0 +1,25 @@
+{
+  "name": "ProductDiscount__31733c9b5155",
+  "modelName": "ProductDiscount",
+  "tableName": "product_discounts",
+  "schemaHash": "31733c9b5155c55609213a49dc56781a6cf4fd8fbb41f7f735607637538c75c9",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.391Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "productId",
+    "name",
+    "discountType",
+    "discountValue",
+    "minQuantity",
+    "maxQuantity",
+    "startDate",
+    "endDate",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "product"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CustomFieldDef__0fbfcc2b010f",
+  "modelName": "CustomFieldDef",
+  "tableName": "custom_field_defs",
+  "schemaHash": "0fbfcc2b010fb4093c692feae1eb054c7a312235de7897f4e130c8b5a1565119",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.000Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "entityType",
+    "fieldName",
+    "fieldType",
+    "options",
+    "required",
+    "sortOrder",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

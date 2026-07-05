@@ -1,0 +1,22 @@
+{
+  "name": "HiringStage__a182704c4b7a",
+  "modelName": "HiringStage",
+  "tableName": "hiring_stages",
+  "schemaHash": "a182704c4b7a943046daedfded9b0e8482afef49d2eef9bb226f60f522b48b69",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.059Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "sortOrder",
+    "status",
+    "type",
+    "isDefault",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "jobPostings"
+  ]
+}

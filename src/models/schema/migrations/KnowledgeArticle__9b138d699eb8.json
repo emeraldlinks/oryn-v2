@@ -1,0 +1,23 @@
+{
+  "name": "KnowledgeArticle__9b138d699eb8",
+  "modelName": "KnowledgeArticle",
+  "tableName": "knowledge_articles",
+  "schemaHash": "9b138d699eb8c70d149d142abfc1b98e70347dc151cbf7fae9d3b8e33505ca4a",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.262Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "bodyHtml",
+    "categories",
+    "tags",
+    "status",
+    "views",
+    "helpfulCount",
+    "notHelpfulCount",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

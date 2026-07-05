@@ -1,0 +1,21 @@
+{
+  "name": "SLAPolicy__5c7469e77240",
+  "modelName": "SLAPolicy",
+  "tableName": "sla_policies",
+  "schemaHash": "5c7469e77240eca8f762e8140376deb5df29be528238e074c8a99fd16c184ae0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.459Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "responseTimeMinutes",
+    "resolutionTimeMinutes",
+    "conditions",
+    "escalationRules",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

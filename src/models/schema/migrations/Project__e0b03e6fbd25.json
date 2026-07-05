@@ -1,0 +1,28 @@
+{
+  "name": "Project__e0b03e6fbd25",
+  "modelName": "Project",
+  "tableName": "projects",
+  "schemaHash": "e0b03e6fbd25c276fc49d5743025c5f8354d96a46e8b07939ab1f947e9f206e0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.396Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "status",
+    "priority",
+    "ownerId",
+    "startDate",
+    "endDate",
+    "tags",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "workspace",
+    "owner",
+    "tasks",
+    "milestones"
+  ]
+}

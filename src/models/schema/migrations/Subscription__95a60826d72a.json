@@ -1,0 +1,28 @@
+{
+  "name": "Subscription__95a60826d72a",
+  "modelName": "Subscription",
+  "tableName": "subscriptions",
+  "schemaHash": "95a60826d72a9e2e860c0ed9b44a810704d16f5876fabca7783623b369a28066",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.606Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "planId",
+    "status",
+    "startDate",
+    "endDate",
+    "nextBillingDate",
+    "amount",
+    "currency",
+    "paymentProvider",
+    "paymentProviderId",
+    "cancelledAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "plan",
+    "invoices"
+  ]
+}

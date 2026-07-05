@@ -1,0 +1,19 @@
+{
+  "name": "CohortData__70f97facd300",
+  "modelName": "CohortData",
+  "tableName": "cohort_data",
+  "schemaHash": "70f97facd30056b63b4436350eb0f68544463a3a09ee5ce2142152d15a29890f",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.970Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "cohortDate",
+    "period",
+    "userCount",
+    "retentionData",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

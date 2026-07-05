@@ -1,0 +1,24 @@
+{
+  "name": "EmailSync__55f3bb93346b",
+  "modelName": "EmailSync",
+  "tableName": "email_syncs",
+  "schemaHash": "55f3bb93346b4d410580ac5f9d436575994a53485614f9cdaf962e1056b0df5d",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.025Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "provider",
+    "accessToken",
+    "refreshToken",
+    "expiresAt",
+    "email",
+    "lastSyncedAt",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

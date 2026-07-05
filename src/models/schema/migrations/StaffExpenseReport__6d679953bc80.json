@@ -1,0 +1,28 @@
+{
+  "name": "StaffExpenseReport__6d679953bc80",
+  "modelName": "StaffExpenseReport",
+  "tableName": "staff_expense_reports",
+  "schemaHash": "6d679953bc803f68aff3e9e622ed27c08baa83a60fd6d83a7ac3514ce60612ed",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.499Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "title",
+    "description",
+    "amount",
+    "category",
+    "receiptUrl",
+    "status",
+    "approvedById",
+    "approvedAt",
+    "reimbursedAt",
+    "notes",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "approvedBy"
+  ]
+}

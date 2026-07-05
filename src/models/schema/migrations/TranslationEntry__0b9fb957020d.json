@@ -1,0 +1,22 @@
+{
+  "name": "TranslationEntry__0b9fb957020d",
+  "modelName": "TranslationEntry",
+  "tableName": "translation_entries",
+  "schemaHash": "0b9fb957020d09433e45c4b889b13a91bf3790aa65fadf97a43dc0981582e5d5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.643Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "languagePackId",
+    "key",
+    "value",
+    "namespace",
+    "approvedById",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "languagePack",
+    "approvedBy"
+  ]
+}

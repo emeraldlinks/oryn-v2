@@ -1,0 +1,19 @@
+{
+  "name": "ForumPost__627838385578",
+  "modelName": "ForumPost",
+  "tableName": "forum_posts",
+  "schemaHash": "627838385578af2540c70c9a3e67b7fcf93026739a6fbdd4b7881b38400db498",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.053Z",
+  "fields": [
+    "id",
+    "topicId",
+    "authorId",
+    "bodyHtml",
+    "isSolution",
+    "createdAt",
+    "updatedAt",
+    "topic",
+    "author"
+  ]
+}

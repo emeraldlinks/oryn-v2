@@ -1,0 +1,22 @@
+{
+  "name": "WebhookEndpoint__95d2005dd0f1",
+  "modelName": "WebhookEndpoint",
+  "tableName": "webhook_endpoints",
+  "schemaHash": "95d2005dd0f1b1de3f355aa05b72ed5a40e6c48f509e5bc956e73fb303fddf8f",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.675Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "url",
+    "events",
+    "headers",
+    "active",
+    "successCount",
+    "failureCount",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

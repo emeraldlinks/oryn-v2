@@ -1,0 +1,27 @@
+{
+  "name": "StaffPerformanceReview__bbadbff498b5",
+  "modelName": "StaffPerformanceReview",
+  "tableName": "staff_performance_reviews",
+  "schemaHash": "bbadbff498b5872f893dcd3af5481632080052ab50e7e793253858df93f015d7",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.511Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "reviewerId",
+    "reviewDate",
+    "period",
+    "rating",
+    "goals",
+    "achievements",
+    "areasForImprovement",
+    "overallRating",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee",
+    "reviewer"
+  ]
+}

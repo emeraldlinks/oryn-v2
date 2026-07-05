@@ -1,0 +1,33 @@
+{
+  "name": "Plugin__c9a9648e46fc",
+  "modelName": "Plugin",
+  "tableName": "plugins",
+  "schemaHash": "c9a9648e46fc901122d84ea402d4be015140f99e0950d4fd7e848009c2892f5c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.366Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "displayName",
+    "description",
+    "version",
+    "author",
+    "repositoryUrl",
+    "iconUrl",
+    "categories",
+    "permissions",
+    "config",
+    "configSchema",
+    "dependencies",
+    "status",
+    "lastError",
+    "installCount",
+    "runCount",
+    "isInternal",
+    "lastRunAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

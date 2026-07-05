@@ -1,0 +1,25 @@
+{
+  "name": "Document__7eb68d37d1cd",
+  "modelName": "Document",
+  "tableName": "documents",
+  "schemaHash": "7eb68d37d1cd5cb15a0e8d8953c69c35828a04df3a5d2209498423edb75b1415",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.018Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "type",
+    "contentJson",
+    "pdfUrl",
+    "contactId",
+    "dealId",
+    "status",
+    "signedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "deal"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "AuditSetting__0c647e4e89c5",
+  "modelName": "AuditSetting",
+  "tableName": "audit_settings",
+  "schemaHash": "0c647e4e89c5c8259a68430e644e3f6a123428d634bc5523c6fc6ef0c9c5cf89",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.900Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "enabled",
+    "retentionDays",
+    "trackedEvents",
+    "excludedUsers",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

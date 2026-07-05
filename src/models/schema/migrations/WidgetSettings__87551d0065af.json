@@ -1,0 +1,27 @@
+{
+  "name": "WidgetSettings__87551d0065af",
+  "modelName": "WidgetSettings",
+  "tableName": "widget_settings",
+  "schemaHash": "87551d0065af24166d666f16cf8990bbcd27d873ccb1b6c74c10af460bd0fc96",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.684Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "enabled",
+    "primaryColor",
+    "welcomeMessage",
+    "awayMessage",
+    "collectEmail",
+    "showAgentNames",
+    "enableBots",
+    "defaultBotId",
+    "allowedDomains",
+    "customCss",
+    "position",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "defaultBot"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "UsageRecord__4d5a5f7a0200",
+  "modelName": "UsageRecord",
+  "tableName": "usage_records",
+  "schemaHash": "4d5a5f7a0200a3d5dafe16407f39a1a723c169861471386f25aef20b8b524d46",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.656Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "entityType",
+    "count",
+    "period",
+    "recordedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

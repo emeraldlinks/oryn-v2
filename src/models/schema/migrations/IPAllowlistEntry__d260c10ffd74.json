@@ -1,0 +1,18 @@
+{
+  "name": "IPAllowlistEntry__d260c10ffd74",
+  "modelName": "IPAllowlistEntry",
+  "tableName": "ip_allowlist_entries",
+  "schemaHash": "d260c10ffd74efd20a34804a6e746ddefdeef5864e8139e4092cb4747d27faf5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.251Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "ipAddress",
+    "description",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

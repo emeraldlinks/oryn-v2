@@ -1,0 +1,23 @@
+{
+  "name": "BookingLink__a93e2366d65f",
+  "modelName": "BookingLink",
+  "tableName": "booking_links",
+  "schemaHash": "a93e2366d65f1b408ea34f8f975621839fc77ce71147b4dc310b1f8e77ce05d1",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.920Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "slug",
+    "title",
+    "description",
+    "durationMinutes",
+    "availability",
+    "bufferConfig",
+    "active",
+    "totalBookings",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

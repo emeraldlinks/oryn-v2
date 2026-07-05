@@ -1,0 +1,25 @@
+{
+  "name": "OnboardingTask__aa996ea490ab",
+  "modelName": "OnboardingTask",
+  "tableName": "onboarding_tasks",
+  "schemaHash": "aa996ea490abba199ae63fb8e11598b11e6d768260d9efb3bd08083bab2b8b26",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.334Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "title",
+    "description",
+    "status",
+    "dueDate",
+    "completedAt",
+    "assignedTo",
+    "sortOrder",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "assignee"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "FAQItem__5dd34360b7ae",
+  "modelName": "FAQItem",
+  "tableName": "faq_items",
+  "schemaHash": "5dd34360b7ae5276b39e3de7cb1afc5258f3c4d9082ea3c7d571f58e2cb06164",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.043Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "question",
+    "bodyHtml",
+    "category",
+    "sortOrder",
+    "published",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

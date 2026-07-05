@@ -1,0 +1,19 @@
+{
+  "name": "FeatureFlag__30e57087971d",
+  "modelName": "FeatureFlag",
+  "tableName": "feature_flags",
+  "schemaHash": "30e57087971dde7577e3cf64b4eec3a0a789ab3e7ddad0915d43430e4a2a4e64",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.044Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "key",
+    "enabled",
+    "description",
+    "rules",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CustomDomain__53598a813eb3",
+  "modelName": "CustomDomain",
+  "tableName": "custom_domains",
+  "schemaHash": "53598a813eb3d2c3e213f67894c66f5f43ee4b2adc5d14854c9af39e70cd0c03",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.996Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "domain",
+    "verified",
+    "verifiedAt",
+    "sslEnabled",
+    "sslExpiresAt",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

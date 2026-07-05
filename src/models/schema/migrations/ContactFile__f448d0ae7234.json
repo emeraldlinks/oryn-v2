@@ -1,0 +1,26 @@
+{
+  "name": "ContactFile__f448d0ae7234",
+  "modelName": "ContactFile",
+  "tableName": "contact_files",
+  "schemaHash": "f448d0ae7234f9f6c704ada083d75d1ec6859e3922a9a8fe07866406e284eb7b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.985Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "fileName",
+    "fileType",
+    "fileSize",
+    "fileUrl",
+    "uploadedBy",
+    "uploadedById",
+    "description",
+    "isSharedWithClient",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "uploadedByUser"
+  ]
+}

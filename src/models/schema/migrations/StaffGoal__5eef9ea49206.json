@@ -1,0 +1,25 @@
+{
+  "name": "StaffGoal__5eef9ea49206",
+  "modelName": "StaffGoal",
+  "tableName": "staff_goals",
+  "schemaHash": "5eef9ea49206e2b1175475af4e9964d3f1e8993b377c16998b4324b7ab697bbe",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.502Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "title",
+    "description",
+    "type",
+    "keyResults",
+    "progress",
+    "startDate",
+    "targetDate",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee"
+  ]
+}

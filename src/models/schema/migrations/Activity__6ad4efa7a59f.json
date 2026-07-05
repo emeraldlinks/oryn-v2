@@ -1,0 +1,26 @@
+{
+  "name": "Activity__6ad4efa7a59f",
+  "modelName": "Activity",
+  "tableName": "activities",
+  "schemaHash": "6ad4efa7a59f98c13d2390131463526a3a5000e2140067bf406dd28b313d66e2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.850Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "type",
+    "subject",
+    "body",
+    "contactId",
+    "dealId",
+    "userId",
+    "dueAt",
+    "completedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "deal",
+    "user"
+  ]
+}

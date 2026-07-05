@@ -1,0 +1,27 @@
+{
+  "name": "SocialPost__83dd02c709a1",
+  "modelName": "SocialPost",
+  "tableName": "social_posts",
+  "schemaHash": "83dd02c709a12b3d37104016941de38bc097172206d5f45fc4031734b4bcc397",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.472Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "socialAccountId",
+    "content",
+    "mediaUrls",
+    "status",
+    "scheduledAt",
+    "publishedAt",
+    "platformPostId",
+    "likes",
+    "comments",
+    "shares",
+    "reach",
+    "createdAt",
+    "updatedAt",
+    "account",
+    "replies"
+  ]
+}

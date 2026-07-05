@@ -1,0 +1,19 @@
+{
+  "name": "CannedResponse__361cfdcc6538",
+  "modelName": "CannedResponse",
+  "tableName": "canned_responses",
+  "schemaHash": "361cfdcc6538924f3ee65f85f98ae0c954779e1661af07cdb5b40597a68ce3e2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.960Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "bodyHtml",
+    "shortcuts",
+    "category",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

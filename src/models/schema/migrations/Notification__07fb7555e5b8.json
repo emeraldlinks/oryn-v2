@@ -1,0 +1,22 @@
+{
+  "name": "Notification__07fb7555e5b8",
+  "modelName": "Notification",
+  "tableName": "notifications",
+  "schemaHash": "07fb7555e5b8a8690a4779d213583c033cc341b7a0f1f337524e0c1f196cca63",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.317Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "type",
+    "title",
+    "body",
+    "readAt",
+    "meta",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

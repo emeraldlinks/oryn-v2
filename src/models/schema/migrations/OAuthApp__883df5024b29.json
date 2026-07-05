@@ -1,0 +1,21 @@
+{
+  "name": "OAuthApp__883df5024b29",
+  "modelName": "OAuthApp",
+  "tableName": "oauth_apps",
+  "schemaHash": "883df5024b29869d4c24a9b04d5a6bf4e65fab610b98a198a567df10661cf7e2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.327Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "redirectUris",
+    "clientId",
+    "clientSecret",
+    "scopes",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

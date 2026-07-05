@@ -1,0 +1,22 @@
+{
+  "name": "StaffLeaveType__8e4749b3fa24",
+  "modelName": "StaffLeaveType",
+  "tableName": "staff_leave_types",
+  "schemaHash": "8e4749b3fa24ea3bd7e9ea0bd11afc2c75896b247d9cd5b0ee2d63bb6eb88b6c",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.509Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "description",
+    "daysAllowed",
+    "isPaid",
+    "requiresApproval",
+    "carryForward",
+    "genderRestriction",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

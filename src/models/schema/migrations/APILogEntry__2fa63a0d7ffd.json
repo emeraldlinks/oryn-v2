@@ -1,0 +1,22 @@
+{
+  "name": "APILogEntry__2fa63a0d7ffd",
+  "modelName": "APILogEntry",
+  "tableName": "api_log_entries",
+  "schemaHash": "2fa63a0d7ffd7b6a6663000c4c672c1bc6b996c87090260c901d56c84932bce5",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:45.886Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "userId",
+    "method",
+    "path",
+    "statusCode",
+    "durationMs",
+    "ipAddress",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

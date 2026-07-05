@@ -1,0 +1,26 @@
+{
+  "name": "Ticket__27ec0c7f3c0d",
+  "modelName": "Ticket",
+  "tableName": "tickets",
+  "schemaHash": "27ec0c7f3c0d3377ae48891823e5cb3c69a6df74fefc38ab22d4432076ccd1b0",
+  "batch": 6,
+  "appliedAt": "2026-07-04T02:20:02.561Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "contactId",
+    "subject",
+    "status",
+    "priority",
+    "assignedTo",
+    "resolvedAt",
+    "createdAt",
+    "updatedAt",
+    "deletedAt",
+    "description",
+    "workspace",
+    "contact",
+    "assignee",
+    "messages"
+  ]
+}

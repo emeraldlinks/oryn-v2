@@ -1,0 +1,24 @@
+{
+  "name": "SocialAccount__ea9c54deb624",
+  "modelName": "SocialAccount",
+  "tableName": "social_accounts",
+  "schemaHash": "ea9c54deb624a93865b4394122e47f92171ac626508a3ec04c4ca58f0b63813b",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.465Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "platform",
+    "accountName",
+    "accessToken",
+    "refreshToken",
+    "expiresAt",
+    "profileImageUrl",
+    "connectedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "posts",
+    "adCampaigns"
+  ]
+}

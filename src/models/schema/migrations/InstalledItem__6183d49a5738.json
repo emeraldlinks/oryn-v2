@@ -1,0 +1,21 @@
+{
+  "name": "InstalledItem__6183d49a5738",
+  "modelName": "InstalledItem",
+  "tableName": "installed_items",
+  "schemaHash": "6183d49a57381e20179ff83763848798c630f954a04f3d0c0ccd05d57103fc24",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.061Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "listingId",
+    "settings",
+    "active",
+    "installedById",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "listing",
+    "installedBy"
+  ]
+}

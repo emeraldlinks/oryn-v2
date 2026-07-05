@@ -1,0 +1,20 @@
+{
+  "name": "Whiteboard__651b796c9b7b",
+  "modelName": "Whiteboard",
+  "tableName": "whiteboards",
+  "schemaHash": "651b796c9b7b843ead4724f7e8367f7f1fea4eb1e5c0c5672e40b2ce906a56c0",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.683Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "data",
+    "participants",
+    "createdBy",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "creator"
+  ]
+}

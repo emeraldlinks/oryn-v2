@@ -1,0 +1,20 @@
+{
+  "name": "EscalationRule__c8faf5004c3c",
+  "modelName": "EscalationRule",
+  "tableName": "escalation_rules",
+  "schemaHash": "c8faf5004c3c8ca2cee82f941250542369efb1c874dd1bc580cdfc9340cee654",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.038Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "triggerType",
+    "conditions",
+    "actions",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}

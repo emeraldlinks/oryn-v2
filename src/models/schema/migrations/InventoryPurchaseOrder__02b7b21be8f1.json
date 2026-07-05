@@ -1,0 +1,33 @@
+{
+  "name": "InventoryPurchaseOrder__02b7b21be8f1",
+  "modelName": "InventoryPurchaseOrder",
+  "tableName": "inventory_purchase_orders",
+  "schemaHash": "02b7b21be8f1c3795e0bb4aaf4a5bcd04660ed1229391349017d32d89a0acf40",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.107Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "supplierId",
+    "orderNumber",
+    "status",
+    "orderDate",
+    "expectedDate",
+    "deliveredDate",
+    "subtotal",
+    "tax",
+    "shipping",
+    "totalAmount",
+    "currency",
+    "notes",
+    "createdById",
+    "approvedById",
+    "approvedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "supplier",
+    "createdBy",
+    "approvedBy"
+  ]
+}

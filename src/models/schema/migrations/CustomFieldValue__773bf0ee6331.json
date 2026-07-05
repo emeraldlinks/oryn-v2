@@ -1,0 +1,20 @@
+{
+  "name": "CustomFieldValue__773bf0ee6331",
+  "modelName": "CustomFieldValue",
+  "tableName": "custom_field_values",
+  "schemaHash": "773bf0ee6331be5ca96c0c629f7d6eae6446195fca88b5b98df08226b95876fd",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.002Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "entityType",
+    "entityId",
+    "fieldDefId",
+    "value",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "fieldDef"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Expense__15807108015b",
+  "modelName": "Expense",
+  "tableName": "expenses",
+  "schemaHash": "15807108015ba4c20fc1317d714c46e698f19caa4cc5c564f63e585cb4b059f2",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.041Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "description",
+    "amount",
+    "currency",
+    "category",
+    "expenseDate",
+    "userId",
+    "receiptUrl",
+    "reimbursedAt",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "user"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "StaffCertification__1f2f7b18e22c",
+  "modelName": "StaffCertification",
+  "tableName": "staff_certifications",
+  "schemaHash": "1f2f7b18e22c6229a6999207e0cfa5dc52db8e84cc286fb0638660cf868b0fc6",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.481Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "employeeId",
+    "name",
+    "issuingBody",
+    "certificateNumber",
+    "issueDate",
+    "expiryDate",
+    "isVerified",
+    "attachmentUrl",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "employee"
+  ]
+}

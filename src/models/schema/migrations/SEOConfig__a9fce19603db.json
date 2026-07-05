@@ -1,0 +1,24 @@
+{
+  "name": "SEOConfig__a9fce19603db",
+  "modelName": "SEOConfig",
+  "tableName": "seo_configs",
+  "schemaHash": "a9fce19603db56c1ce3dcc3ea3a703aa8c3da092143a335458229e3655d2a553",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.442Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "pageId",
+    "metaTitle",
+    "metaDescription",
+    "keywords",
+    "ogImageUrl",
+    "canonicalUrl",
+    "noIndex",
+    "structuredData",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "page"
+  ]
+}

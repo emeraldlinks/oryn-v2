@@ -1,0 +1,27 @@
+{
+  "name": "Meeting__d2163c240a39",
+  "modelName": "Meeting",
+  "tableName": "meetings",
+  "schemaHash": "d2163c240a3983b270daabb6d3e29ca4b22cbcaf2b9032a10d9a0a4baf5464e4",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.308Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "title",
+    "contactId",
+    "dealId",
+    "userId",
+    "scheduledAt",
+    "duration",
+    "meetingUrl",
+    "notes",
+    "status",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "contact",
+    "deal",
+    "user"
+  ]
+}

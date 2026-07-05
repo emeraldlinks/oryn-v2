@@ -1,0 +1,20 @@
+{
+  "name": "Form__feee224a3e0e",
+  "modelName": "Form",
+  "tableName": "forms",
+  "schemaHash": "feee224a3e0ea79577029598ab90ab518881a0ee7af391456edafcd04e7a3fb1",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.047Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "name",
+    "fieldsJson",
+    "submissions",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace",
+    "submissionsList"
+  ]
+}

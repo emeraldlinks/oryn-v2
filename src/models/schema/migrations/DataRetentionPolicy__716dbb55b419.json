@@ -1,0 +1,19 @@
+{
+  "name": "DataRetentionPolicy__716dbb55b419",
+  "modelName": "DataRetentionPolicy",
+  "tableName": "data_retention_policies",
+  "schemaHash": "716dbb55b41946e8d8238be372ab3289c7f9bfb765fe1a966420c9b6dd46c1f9",
+  "batch": 1,
+  "appliedAt": "2026-07-04T02:02:46.003Z",
+  "fields": [
+    "id",
+    "workspaceId",
+    "entityType",
+    "retentionDays",
+    "action",
+    "active",
+    "createdAt",
+    "updatedAt",
+    "workspace"
+  ]
+}
