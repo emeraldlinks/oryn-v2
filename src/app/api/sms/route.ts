@@ -38,8 +38,8 @@ export async function POST(req: Request) {
       });
 
       return NextResponse.json({ success: true, sid: result.sid });
-    } catch (err: any) {
-      return NextResponse.json({ error: err.message }, { status: 500 });
+    } catch {
+      return NextResponse.json({ error: "WhatsApp send failed" }, { status: 500 });
     }
   }
 
@@ -66,8 +66,8 @@ export async function POST(req: Request) {
       });
 
       return NextResponse.json({ success: true, sid: result.sid });
-    } catch (err: any) {
-      return NextResponse.json({ error: err.message }, { status: 500 });
+    } catch {
+      return NextResponse.json({ error: "SMS send failed" }, { status: 500 });
     }
   }
 

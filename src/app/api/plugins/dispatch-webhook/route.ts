@@ -26,8 +26,7 @@ export async function POST(req: Request) {
   try {
     await dispatchToPluginWebhooks(workspaceId, event, payload);
     return NextResponse.json({ success: true });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Internal server error";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Failed to dispatch webhook" }, { status: 500 });
   }
 }

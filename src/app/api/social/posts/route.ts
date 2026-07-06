@@ -141,13 +141,19 @@ export async function PUT(req: Request) {
     if (!session?.user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
     const body = await req.json();
-    const { id, ...data } = body;
+    const id = body.id;
     if (!id) return NextResponse.json({ error: "ID required" }, { status: 400 });
 
     const wsId = Number(session.user.workspaceId);
 
+    const allowed: Record<string, unknown> = {};
+    const postFields = ["socialAccountId", "content", "mediaUrls", "status", "scheduledAt", "publishedAt"];
+    for (const field of postFields) {
+      if (body[field] !== undefined) allowed[field] = body[field];
+    }
+
     // If status changing to published and no publishedAt, set it
-    if (data.status === "published") {
+    if (allowed.status === "published" && !allowed.publishedAt) {
       const existing = await db.SocialPost.query()
         .where("id", "=", Number(id))
         .where("workspaceId", "=", wsId)
@@ -156,13 +162,13 @@ export async function PUT(req: Request) {
       if (!existing) return NextResponse.json({ error: "Post not found" }, { status: 404 });
 
       if (!existing.publishedAt) {
-        data.publishedAt = new Date().toISOString();
+        allowed.publishedAt = new Date().toISOString();
       }
     }
 
     await db.SocialPost.update(
       { id: Number(id), workspaceId: wsId },
-      data
+      allowed
     );
 
     const updated = await db.SocialPost.query()

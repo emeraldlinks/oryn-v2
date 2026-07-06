@@ -83,7 +83,13 @@ export async function PUT(
   const contactId = Number((await params).id);
   const wsId = Number(session.user.workspaceId);
 
-  await db.Contact.update({ id: contactId, workspaceId: wsId }, body);
+  const allowed: Record<string, unknown> = {};
+  const contactFields = ["firstName", "lastName", "email", "phone", "company", "title", "source", "status", "assignedTo", "tags", "customFields", "notes", "contactManagerId", "branchId"];
+  for (const field of contactFields) {
+    if (body[field] !== undefined) allowed[field] = body[field];
+  }
+
+  await db.Contact.update({ id: contactId, workspaceId: wsId }, allowed);
 
   const updated = await db.Contact.query()
     .preload("assignee")

@@ -56,11 +56,17 @@ export async function PUT(req: Request) {
   if (!session?.user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
   const body = await req.json();
-  const { id, ...data } = body;
+  const id = body.id;
+
+  const allowed: Record<string, unknown> = {};
+  const dealFields = ["contactId", "title", "value", "currency", "stage", "probability", "expectedCloseDate", "assignedTo", "branchId", "notes", "lostReason", "tags"];
+  for (const field of dealFields) {
+    if (body[field] !== undefined) allowed[field] = body[field];
+  }
 
   await db.Deal.update(
     { id: Number(id), workspaceId: Number(session.user.workspaceId) },
-    data
+    allowed
   );
 
   return NextResponse.json({ success: true });

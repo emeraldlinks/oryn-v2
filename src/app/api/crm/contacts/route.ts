@@ -129,15 +129,17 @@ export async function PUT(req: Request) {
 
   const wsId = Number(session.user.workspaceId);
   const body = await req.json();
-  const { id, ...data } = body;
+  const id = body.id;
 
-  // Don't allow overwriting accessCode through normal update
-  delete data.accessCode;
-  delete data.shortId;
+  const allowed: Record<string, unknown> = {};
+  const contactFields = ["firstName", "lastName", "email", "phone", "company", "title", "source", "status", "assignedTo", "tags", "customFields", "notes", "contactManagerId", "branchId"];
+  for (const field of contactFields) {
+    if (body[field] !== undefined) allowed[field] = body[field];
+  }
 
   await db.Contact.update(
     { id: Number(id), workspaceId: wsId },
-    data
+    allowed
   );
 
   return NextResponse.json({ success: true });

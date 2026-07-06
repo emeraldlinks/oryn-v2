@@ -59,7 +59,7 @@ export async function POST(req: NextRequest) {
         "Content-Disposition": `attachment; filename="${filename}.pdf"`,
       },
     });
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Document generation failed" }, { status: 500 });
   }
 }

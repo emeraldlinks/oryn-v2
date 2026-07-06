@@ -740,12 +740,11 @@ Only respond with valid JSON. The reply should explain what was changed or why.`
       action: actionExecuted, actionError,
       provider: providerConfig.provider, model: providerConfig.modelName || "default",
     });
-  } catch (err) {
-    const msg = err instanceof Error ? err.message : "AI request failed";
-    history.push({ role: "assistant", content: `Error: ${msg}` });
+  } catch {
+    history.push({ role: "assistant", content: "Error: AI request failed" });
     await db.AIConversation.update(
       { id: conversation.id }, { messages: history as unknown as Record<string, unknown> }
     );
-    return NextResponse.json({ error: msg }, { status: 500 });
+    return NextResponse.json({ error: "AI request failed" }, { status: 500 });
   }
 }

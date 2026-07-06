@@ -70,8 +70,8 @@ export async function POST(req: Request) {
     );
 
     return NextResponse.json({ status: "success", result });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Unknown error";
+  } catch {
+    const message = "Action execution failed";
 
     await db.AIAction.update(
       { id: actionLog.id, workspaceId: wsId },

@@ -88,8 +88,8 @@ export async function POST(req: Request) {
           default:
             actionResults.push({ type: "unknown", action: action.type });
         }
-      } catch (err: any) {
-        actionResults.push({ type: "error", message: err.message });
+      } catch {
+        actionResults.push({ type: "error", message: "Action execution failed" });
       }
     }
 

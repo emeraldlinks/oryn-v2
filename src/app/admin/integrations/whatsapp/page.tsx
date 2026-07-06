@@ -201,7 +201,7 @@ export default function WhatsAppPage() {
                 placeholder="A random string for webhook verification"
               />
               <p className="text-xs text-muted-foreground mt-1">
-                Set this in Meta Developer Portal > Webhook > Verify Token
+                Set this in Meta Developer Portal {'>'} Webhook {'>'} Verify Token
               </p>
             </div>
           </div>

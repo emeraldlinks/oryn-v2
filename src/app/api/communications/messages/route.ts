@@ -52,11 +52,17 @@ export async function PUT(req: Request) {
   if (!session?.user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
   const body = await req.json();
-  const { id, ...data } = body;
+  const id = body.id;
+
+  const allowed: Record<string, unknown> = {};
+  const msgFields = ["subject", "content", "status", "direction", "channel", "contactId", "fromAddress", "toAddress", "body", "readAt"];
+  for (const field of msgFields) {
+    if (body[field] !== undefined) allowed[field] = body[field];
+  }
 
   await db.Message.update(
     { id: Number(id), workspaceId: Number(session.user.workspaceId) },
-    data
+    allowed
   );
 
   return NextResponse.json({ success: true });

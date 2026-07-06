@@ -44,8 +44,8 @@ export async function POST(req: Request) {
       name, authType, credentials, apiBaseUrl, scopes,
     });
     return NextResponse.json(connection, { status: 201 });
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 400 });
+  } catch {
+    return NextResponse.json({ error: "Failed to create connection" }, { status: 400 });
   }
 }
 
@@ -63,8 +63,8 @@ export async function PUT(req: Request) {
       name, credentials, apiBaseUrl, scopes, active,
     });
     return NextResponse.json(connection);
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 400 });
+  } catch {
+    return NextResponse.json({ error: "Failed to update connection" }, { status: 400 });
   }
 }
 

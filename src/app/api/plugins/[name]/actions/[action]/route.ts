@@ -49,9 +49,8 @@ export async function POST(
         success: webhookResponse.ok,
         data: data || undefined,
       };
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      result = { success: false, error: message };
+    } catch {
+      result = { success: false, error: "Plugin action failed" };
     }
   } else {
     result = { success: true, data: { message: `Action "${actionName}" executed` } };

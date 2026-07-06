@@ -53,7 +53,7 @@ export default function CandidateDetailPage() {
               <p className="text-muted-foreground">{candidate.currentPosition}{candidate.currentCompany ? ` at ${candidate.currentCompany}` : ""}</p>
               <div className="flex gap-3 mt-2">
                 {candidate.email && <a href={`mailto:${candidate.email}`} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"><Mail className="h-3.5 w-3.5" /> {candidate.email}</a>}
-                {candidate.phone && <span className="flex items-center gap-1 text-sm text-muted-foreground"><Phone className="h-3.5 w-3.5" /> {candidate.phone}</a>}
+                {candidate.phone && <span className="flex items-center gap-1 text-sm text-muted-foreground"><Phone className="h-3.5 w-3.5" /> {candidate.phone}</span>}
                 {candidate.linkedInUrl && <a href={candidate.linkedInUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"><Linkedin className="h-3.5 w-3.5" /> LinkedIn</a>}
               </div>
             </div>

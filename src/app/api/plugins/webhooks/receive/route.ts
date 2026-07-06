@@ -27,8 +27,8 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({ success: true, received: true });
-  } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Failed to process webhook" }, { status: 500 });
   }
 }
 

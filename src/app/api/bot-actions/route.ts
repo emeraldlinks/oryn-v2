@@ -394,8 +394,8 @@ export async function POST(req: Request) {
         );
 
         return NextResponse.json({ data });
-      } catch (err) {
-        const message = err instanceof Error ? err.message : "Unknown error";
+      } catch {
+        const message = "Action execution failed";
         await db.AIAction.update(
           { id: actionLog.id, workspaceId: wsId },
           { status: "failed", errorMessage: message }
@@ -403,8 +403,7 @@ export async function POST(req: Request) {
         return NextResponse.json({ error: message }, { status: 400 });
       }
     });
-  } catch (err) {
-    const message = err instanceof Error ? err.message : "Internal server error";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Internal server error" }, { status: 500 });
   }
 }

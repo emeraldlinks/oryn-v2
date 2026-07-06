@@ -33,10 +33,10 @@ export async function POST(req: Request) {
       model: result.model,
       message: "Connection successful",
     });
-  } catch (err: any) {
+  } catch {
     return NextResponse.json({
       success: false,
-      error: err.message || "Connection failed",
+      error: "Connection failed",
     });
   }
 }
